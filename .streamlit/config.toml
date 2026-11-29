@@ -1,8 +1,10 @@
 [theme]
-primaryColor = "#1F5FBF"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F4F6F9"
-textColor = "#1F2937"
+# Tema oscuro (Nico, 29/11): fondo azul marino, acento celeste.
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#E5E7EB"
 
 [browser]
 gatherUsageStats = false
