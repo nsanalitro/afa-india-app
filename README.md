@@ -70,7 +70,9 @@ escribe la fila de encabezados) cuando Nico lo autorice. El foco de cada sesión
 
 ## Pendiente
 
-- Subir a GitHub y a Streamlit Cloud (todavía no se subió nada).
+- Deploy en Streamlit Cloud. El repo privado ya existe: `nsanalitro/afa-india-app`, rama `main`, archivo `app.py`; se subió el 29/11.
+  En Secrets van `[auth] password` (una contraseña nueva, no la local) y `[gcp_service_account]` (el contenido del JSON).
+  Los pega Nico.
 - Fechas y temas de los zooms posteriores al lanzamiento (los pasa Nico).
 - Cuenta de servicio propia de India.
 - Datos que faltan para enviar: relevamiento (categorías, días, espacios), link del formulario, correo del director,
