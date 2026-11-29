@@ -1,0 +1,155 @@
+{
+ "id": "PRR-05",
+ "ref_afa": null,
+ "familia": "Pase y Recepción – Recepciones",
+ "familia_cod": "PRR",
+ "fuente": {
+  "archivo": "6. Ejercitaciones AFA Internacional -20261019T102503Z-1-001\\6. Ejercitaciones AFA Internacional_\\5. Carpeta de Ejercitaciones Completas (506)\\1a. Secuencias Técnica Conceptual - Foco Infantiles (118)\\2. Pase y Recepción (53)\\1. PPT\\2. Pase y Recepción - Recepciones (15).pptx",
+  "diap": 10
+ },
+ "autor": "Lic. Lucas Maggiolo",
+ "etiqueta": null,
+ "deriva_de": null,
+ "nivel": 3,
+ "estado": "lista_india",
+ "titulo_es": "Pase y Recepción – Recepciones 5",
+ "orientado_a": "Orientado a Relaciones",
+ "atributos": {
+  "tipo_tarea": "Técnica Conceptual",
+  "tiempo_pausa": "Según Demandas",
+  "duelo_colectivo": "NO",
+  "espacio_compartido": "NO",
+  "eii": "Según Demandas",
+  "equilibrio": "NO",
+  "orientacion": "SÍ",
+  "posesion_ilimitada": "NO"
+ },
+ "jugadores": {
+  "n": null,
+  "estructura": null
+ },
+ "espacio_m": null,
+ "duracion": {
+  "total_min": null,
+  "series": null,
+  "pausa": null
+ },
+ "desarrollo_es": "Asociación de 2 jugadores\nSe inicia simultáneamente en ambas parejas con un pase vertical y una posterior descarga; una vez esto, el futuro receptor, se mueve hacia un lateral e inmediatamente se desplaza a máxima velocidad hacia el espacio a espaldas de dicha figura, recepcionando y definiendo en alguno de los arcos de precisión.",
+ "variantes_es": [],
+ "que_ver_es": {
+  "mcb": "Perfilamientos – Velocidad en la Circulación - Tensión del Pase - Temporización del Desmarque – Pase Preciso – Finalización",
+  "msb": null,
+  "trans_ofensiva": null,
+  "trans_defensiva": null
+ },
+ "titulo_en": "Passing and receiving – Receiving 5",
+ "desarrollo_en": "Combination between 2 players\nBoth pairs start at the same time with a vertical pass and a lay-off; then the player who will receive moves out to the side and immediately sprints into the space behind the mannequin, receiving and finishing in one of the target goals.",
+ "variantes_en": null,
+ "que_ver_en": {
+  "mcb": "Body shape – Speed of ball circulation – Weight of the pass – Timing of the run – Accurate passing – Finishing"
+ },
+ "img_original": {
+  "archivo": "img/PRR-05.png",
+  "w": 1366,
+  "h": 768
+ },
+ "diagrama": {
+  "v": 1,
+  "campo": {
+   "w": 49,
+   "h": 18,
+   "medidas": null,
+   "borde": false
+  },
+  "el": [
+   {
+    "t": "plato",
+    "x": 3,
+    "y": 9
+   },
+   {
+    "id": "A1",
+    "t": "jug",
+    "eq": "A",
+    "x": 5,
+    "y": 9
+   },
+   {
+    "t": "balon",
+    "x": 12,
+    "y": 9
+   },
+   {
+    "id": "A2",
+    "t": "jug",
+    "eq": "A",
+    "x": 21.5,
+    "y": 9
+   },
+   {
+    "t": "plato",
+    "x": 23.5,
+    "y": 9
+   },
+   {
+    "id": "A3",
+    "t": "jug",
+    "eq": "A",
+    "x": 25.5,
+    "y": 9
+   },
+   {
+    "t": "balon",
+    "x": 35,
+    "y": 9
+   },
+   {
+    "id": "A4",
+    "t": "jug",
+    "eq": "A",
+    "x": 42,
+    "y": 9
+   },
+   {
+    "t": "plato",
+    "x": 44,
+    "y": 9
+   },
+   {
+    "t": "maniqui",
+    "x": 24,
+    "y": 14.5
+   },
+   {
+    "t": "maniqui",
+    "x": 24,
+    "y": 4
+   }
+  ],
+  "acc": [],
+  "notas": "Copia fiel, sin la marca de agua: posiciones de las dos parejas, platos, balones y maniquíes. Sin flechas, como el original (la secuencia admite más de una lectura). El texto menciona 'arcos de precisión' que el original no dibuja: no los agregué. Proporciones del original (la ficha no trae medidas)."
+ },
+ "momento": [
+  "mcb"
+ ],
+ "principios": [],
+ "uso": [
+  "diagnostico"
+ ],
+ "edad": null,
+ "avisos": [],
+ "atributos_en": {
+  "tipo_tarea": "Conceptual technique",
+  "tiempo_pausa": "Set according to demand",
+  "duelo_colectivo": "No",
+  "espacio_compartido": "No",
+  "eii": "Set according to demand",
+  "equilibrio": "No",
+  "orientacion": "Yes",
+  "posesion_ilimitada": "No"
+ },
+ "diagrama_modo": "reportlab",
+ "historial": [
+  "2026-11-29: aprobada por Nico (hoja Revision_Diagnostico_S1)"
+ ]
+}

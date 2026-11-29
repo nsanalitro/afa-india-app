@@ -1,0 +1,89 @@
+{
+ "id": "DUO-13",
+ "ref_afa": "O1",
+ "familia": "Duelos – Oleadas",
+ "familia_cod": "DUO",
+ "fuente": {
+  "archivo": "6. Ejercitaciones AFA Internacional -20261019T102503Z-1-001\\6. Ejercitaciones AFA Internacional_\\5. Carpeta de Ejercitaciones Completas (506)\\2. Duelos - Oleadas (20)\\1. Duelos - Oleadas (20)\\Duelos - Oleadas.pptx",
+  "diap": 18
+ },
+ "autor": null,
+ "etiqueta": null,
+ "deriva_de": null,
+ "nivel": 2,
+ "estado": "lista_india",
+ "titulo_es": "Oleadas – Duelos",
+ "orientado_a": "Orientado a Relaciones",
+ "atributos": {
+  "tipo_tarea": "Oleadas - Duelos",
+  "tiempo_pausa": "Definido según Demanda",
+  "duelo_colectivo": "Duelo Individual – Grupal",
+  "espacio_compartido": "Si",
+  "eii": "Definido según Demanda",
+  "equilibrio": "Si – 2 Momentos",
+  "orientacion": "SÍ – 2 Arcos",
+  "posesion_ilimitada": "Si"
+ },
+ "jugadores": {
+  "n": null,
+  "estructura": "1v1"
+ },
+ "espacio_m": null,
+ "duracion": {
+  "total_min": null,
+  "series": null,
+  "pausa": null
+ },
+ "desarrollo_es": "Juego de Oleadas.\nEl jugador 1 en posesión del balón, sale conduciendo en velocidad para enfrentar al jugador 1 del equipo rival que están esperando detrás de la línea media del campo. Juegan 1 vs 1 y cuando la acción finalice (para cualquiera de los dos lados), sale el jugador numero 2 del equipo en posesión inicial para finalizar la acción 2 vs1. Así progresivamente: 1 vs 1 – 2 vs 1 – 2 vs 2 – 3 vs 2 – 3 vs 3",
+ "variantes_es": [],
+ "que_ver_es": {
+  "mcb": "Perfilamientos – Posicionamientos – Pases\nControles – Recepciones\nConducciones – Fijaciones\nGambeta",
+  "msb": "Perfilamientos – Posicionamientos – Posturas – Defensa del Balón – 1 vs 1 – Evitar ser eludido – Regresos",
+  "trans_ofensiva": "Ataque rápido – Búsqueda rápida de convertir el gol",
+  "trans_defensiva": "Presión intensiva – Posicionarse para cubrir el arco."
+ },
+ "titulo_en": "Waves – Duels",
+ "desarrollo_en": "Waves game.\nPlayer 1, in possession, runs with the ball at speed to take on player 1 of the opposing team, who is waiting behind the halfway line. They play 1v1, and when the action ends (either way), player 2 of the team that started in possession comes on to finish the action as a 2v1. And so on, progressively: 1v1 – 2v1 – 2v2 – 3v2 – 3v3.",
+ "variantes_en": null,
+ "que_ver_en": {
+  "mcb": "Body shape – Positioning – Passing / First touch – Receiving / Running with the ball – Fixing a defender / Take-ons",
+  "msb": "Body shape – Positioning – Defensive stance – Defending the ball carrier – 1v1 – Not getting beaten – Recovery runs",
+  "trans_ofensiva": "Quick attack – Looking to score quickly",
+  "trans_defensiva": "Intense pressing – Getting into position to protect the goal"
+ },
+ "img_original": {
+  "archivo": "img/DUO-13.png",
+  "w": 1687,
+  "h": 1002
+ },
+ "diagrama": null,
+ "momento": [
+  "mcb",
+  "msb",
+  "trans_ofensiva",
+  "trans_defensiva"
+ ],
+ "principios": [],
+ "uso": [
+  "diagnostico"
+ ],
+ "edad": null,
+ "avisos": [],
+ "atributos_en": {
+  "tipo_tarea": "Waves – duels",
+  "tiempo_pausa": "Set according to demand",
+  "duelo_colectivo": "Individual – group duel",
+  "espacio_compartido": "Yes",
+  "eii": "Set according to demand",
+  "equilibrio": "Yes – 2 moments",
+  "orientacion": "Yes – 2 goals",
+  "posesion_ilimitada": "Yes"
+ },
+ "diagrama_modo": "png",
+ "leyenda_png_en": [
+  "white / black = goalkeepers"
+ ],
+ "historial": [
+  "2026-11-29: aprobada por Nico (hoja Revision_Diagnostico_S1)"
+ ]
+}

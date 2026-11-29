@@ -1,0 +1,90 @@
+{
+ "id": "DEX-07",
+ "ref_afa": "DE7",
+ "familia": "Dinámicas Extensivas",
+ "familia_cod": "DEX",
+ "fuente": {
+  "archivo": "6. Ejercitaciones AFA Internacional -20261019T102503Z-1-001\\6. Ejercitaciones AFA Internacional_\\5. Carpeta de Ejercitaciones Completas (506)\\3b. Dinamicas Intensivas - Extensivas (70)\\Dinamicas Extensivas (10).pptx",
+  "diap": 9
+ },
+ "autor": null,
+ "etiqueta": null,
+ "deriva_de": null,
+ "nivel": 2,
+ "estado": "lista_india",
+ "titulo_es": "Dinámica Extensiva – 8 vs 8 con Arqueros mas Comodín",
+ "orientado_a": "Orientado a Relaciones",
+ "atributos": {
+  "tipo_tarea": "Dinámicas Extensivas",
+  "tiempo_pausa": "Definido según Demanda",
+  "duelo_colectivo": "SÍ – 2 Equipos con Apoyos",
+  "espacio_compartido": "Si",
+  "eii": "Definido según Demanda",
+  "equilibrio": "SÏ – 4 Momentos",
+  "orientacion": "SÍ – 2 Arcos",
+  "posesion_ilimitada": "SÏ – 4 Momentos"
+ },
+ "jugadores": {
+  "n": null,
+  "estructura": "8v8"
+ },
+ "espacio_m": null,
+ "duracion": {
+  "total_min": null,
+  "series": null,
+  "pausa": null
+ },
+ "desarrollo_es": "Se juega 8 vs 8 con Arqueros que hacen de Apoyos de Seguridad en la zona de base mas 1 Comodín que juega para el equipo en MCB. El objetivo es generar un ataque organizado respetando la ocupación de espacios de manera vertical – horizontal conformando las estructuras apropiadas para llegar a la zona de finalización.",
+ "variantes_es": [],
+ "que_ver_es": {
+  "mcb": "Perfilamientos – Pases entre líneas – Apoyos – Desmarques – Crear Líneas de Pases – Movimientos en busca de Creación de Espacios – Finalizaciones",
+  "msb": "Perfilamientos – Posicionamientos – Posturas – Defensa del Balón – Regresos\nCoberturas – Marcajes",
+  "trans_ofensiva": "Mirar Lejos – Crear Líneas de Pases – Líneas de Pases – Correr a los Espacios",
+  "trans_defensiva": "Cambio de chip – Marcajes – Presión tras Perdida – Retardar acciones"
+ },
+ "titulo_en": "Extensive game – 8v8 with goalkeepers plus a joker",
+ "desarrollo_en": "8v8 with goalkeepers, who act as safety support players in the base zone, plus 1 joker who plays for the team in possession. The aim is to build an organised attack, occupying the space vertically and horizontally and forming the right shapes to reach the finishing zone.",
+ "variantes_en": null,
+ "que_ver_en": {
+  "mcb": "Body shape – Passes between the lines – Support – Runs to get free – Creating passing lanes – Movements to create space – Finishing",
+  "msb": "Body shape – Positioning – Defensive stance – Defending the ball carrier – Recovery runs / Cover – Marking",
+  "trans_ofensiva": "Scanning far – Creating passing lanes – Passing lanes – Running into space",
+  "trans_defensiva": "Switching mindset – Marking – Counter-press – Delaying"
+ },
+ "img_original": {
+  "archivo": "img/DEX-07.png",
+  "w": 1687,
+  "h": 987
+ },
+ "diagrama": null,
+ "momento": [
+  "mcb",
+  "msb",
+  "trans_ofensiva",
+  "trans_defensiva"
+ ],
+ "principios": [],
+ "uso": [
+  "diagnostico"
+ ],
+ "edad": null,
+ "avisos": [],
+ "atributos_en": {
+  "tipo_tarea": "Extensive games",
+  "tiempo_pausa": "Set according to demand",
+  "duelo_colectivo": "Yes – 2 teams with support players",
+  "espacio_compartido": "Yes",
+  "eii": "Set according to demand",
+  "equilibrio": "Yes – 4 moments",
+  "orientacion": "Yes – 2 goals",
+  "posesion_ilimitada": "Yes – 4 moments"
+ },
+ "diagrama_modo": "png",
+ "leyenda_png_en": [
+  "C = Joker",
+  "black / light blue = goalkeepers"
+ ],
+ "historial": [
+  "2026-11-29: aprobada por Nico (hoja Revision_Diagnostico_S1)"
+ ]
+}

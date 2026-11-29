@@ -1,0 +1,187 @@
+{
+ "id": "TC7-01",
+ "ref_afa": null,
+ "familia": "Táctica de Conjunto – Fútbol 7 (Propuesta Facilitadora)",
+ "familia_cod": "TC7",
+ "fuente": {
+  "archivo": "6. Ejercitaciones AFA Internacional -20261019T102503Z-1-001\\6. Ejercitaciones AFA Internacional_\\5. Carpeta de Ejercitaciones Completas (506)\\4. Táctica de Conjunto (86)\\1. Futbol 7 - Propuesta Facilitadora - Táctica de Conjunto (21).pptx",
+  "diap": 4
+ },
+ "autor": null,
+ "deriva_de": null,
+ "nivel": 3,
+ "estado": "lista_india",
+ "titulo_es": "3 vs 3 con Arqueros",
+ "orientado_a": "Orientado a Relaciones",
+ "atributos": {
+  "tipo_tarea": "Duelos",
+  "tiempo_pausa": "Definido según Demanda",
+  "duelo_colectivo": "No – Duelo Individual",
+  "espacio_compartido": "Si",
+  "eii": "Definido según Demanda",
+  "equilibrio": "NO – 2 Momentos",
+  "orientacion": "SÍ – Superar la Línea",
+  "posesion_ilimitada": "Solo para Atacante"
+ },
+ "jugadores": {
+  "n": null,
+  "estructura": "3v3"
+ },
+ "espacio_m": null,
+ "duracion": {
+  "total_min": null,
+  "series": null,
+  "pausa": null
+ },
+ "desarrollo_es": "*Situación Abierta de 3 vs 3 con Arqueros\nEl objetivo es un juego libre en las medidas del campo establecidas. Los objetivos principales de la actividad son: Búsqueda de Profundidad y Asociaciones (Pase – Recepción).\nEl equipo azul debe encontrar a su jugador 3 que está en el otro sector del campo de juego. La distribución de los inicios de la actividad se puede modificar según lo que se pretenda lograr como objetivo del juego.",
+ "variantes_es": [],
+ "que_ver_es": {
+  "mcb": "Perfilamientos – Posicionamientos – Pases\nControles – Recepciones\nConducciones – Fijaciones\nGambeta",
+  "msb": "Perfilamientos – Posicionamientos – Posturas – Defensa del Balón – 1 vs 1 – Evitar ser eludido – Regresos",
+  "trans_ofensiva": null,
+  "trans_defensiva": null
+ },
+ "titulo_en": "3v3 with goalkeepers",
+ "desarrollo_en": "Open 3v3 game with goalkeepers\nThe aim is free play within the set pitch dimensions. The main objectives of the activity are: looking for depth and combinations (pass – receive).\nThe blue team must find their player 3, who is in the other part of the pitch. How each repetition starts can be changed depending on what the game is meant to achieve.",
+ "variantes_en": null,
+ "que_ver_en": {
+  "mcb": "Body shape – Positioning – Passing\nFirst touch – Receiving\nRunning with the ball – Fixing a defender\nTake-ons",
+  "msb": "Body shape – Positioning – Defensive stance – Defending the ball carrier – 1v1 – Not getting beaten – Recovery runs"
+ },
+ "img_original": {
+  "archivo": "img/TC7-01.png",
+  "w": 1337,
+  "h": 823
+ },
+ "diagrama": {
+  "v": 1,
+  "campo": {
+   "w": 58.5,
+   "h": 38.5,
+   "medidas": null
+  },
+  "lineas": [
+   {
+    "x1": 29.5,
+    "y1": 0,
+    "x2": 29.5,
+    "y2": 38.5,
+    "t": "llena"
+   }
+  ],
+  "el": [
+   {
+    "t": "arco",
+    "x": 0,
+    "y": 19.2,
+    "ancho": 6,
+    "mira": "der"
+   },
+   {
+    "t": "arco",
+    "x": 58.5,
+    "y": 19.5,
+    "ancho": 6,
+    "mira": "izq"
+   },
+   {
+    "id": "GK1",
+    "t": "jug",
+    "eq": "GK",
+    "x": 3,
+    "y": 19.5
+   },
+   {
+    "id": "GK2",
+    "t": "jug",
+    "eq": "GK",
+    "x": 56.5,
+    "y": 19.5
+   },
+   {
+    "t": "balon",
+    "x": 53.8,
+    "y": 19.5
+   },
+   {
+    "id": "A1",
+    "t": "jug",
+    "eq": "A",
+    "x": 46,
+    "y": 27,
+    "n": "1"
+   },
+   {
+    "id": "A2",
+    "t": "jug",
+    "eq": "A",
+    "x": 49.5,
+    "y": 5.5,
+    "n": "2"
+   },
+   {
+    "id": "A3",
+    "t": "jug",
+    "eq": "A",
+    "x": 24,
+    "y": 17,
+    "n": "3"
+   },
+   {
+    "id": "B1",
+    "t": "jug",
+    "eq": "B",
+    "x": 19.5,
+    "y": 19.5,
+    "n": "1"
+   },
+   {
+    "id": "B2",
+    "t": "jug",
+    "eq": "B",
+    "x": 37.5,
+    "y": 25.5,
+    "n": "2"
+   },
+   {
+    "id": "B3",
+    "t": "jug",
+    "eq": "B",
+    "x": 37.5,
+    "y": 11,
+    "n": "3"
+   }
+  ],
+  "acc": [],
+  "notas": "Violeta del original = Equipo A (el texto lo llama 'equipo azul'); amarillo = Equipo B. Las 'A' del original son los arqueros (GK). Sin flechas, como el original. Proporciones del original (la ficha no trae medidas)."
+ },
+ "momento": [
+  "mcb",
+  "msb"
+ ],
+ "principios": [],
+ "uso": [
+  "diagnostico"
+ ],
+ "edad": null,
+ "avisos": [],
+ "atributos_en": {
+  "tipo_tarea": "Duels",
+  "tiempo_pausa": "Set according to demand",
+  "duelo_colectivo": "No – individual duel",
+  "espacio_compartido": "Yes",
+  "eii": "Set according to demand",
+  "equilibrio": "No – 2 moments",
+  "orientacion": "Yes – beat the line",
+  "posesion_ilimitada": "Attacker only"
+ },
+ "etiqueta": null,
+ "diagrama_modo": "png",
+ "historial": [
+  "2026-11-29: inglés aprobado por Nico; diagrama = PNG original (opción A)",
+  "2026-11-29: se quitó el asterisco inicial del inglés (pedido de Nico)"
+ ],
+ "leyenda_png_en": [
+  "A = Goalkeeper"
+ ]
+}

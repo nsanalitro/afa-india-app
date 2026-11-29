@@ -1,0 +1,1108 @@
+{
+  "version": "2026-11-29",
+  "descripcion": "Taxonomía AFA para etiquetar y buscar tareas del catálogo. Síntesis de biblioteca/metodologia.md: ahí están el detalle y las fuentes por página. 'nivel_respaldo': afa = criterio metodológico AFA (opinión experta); dato = parámetro explícito de la fuente; sin_cita = afirmación sin referencia; adaptacion = bajada a un club (Vallecas / Santa Perpètua); a_validar = la fuente lo marca abierto o hay contradicción.",
+  "momentos": [
+    {
+      "id": "mcb",
+      "es": "Momento con balón (ataque organizado)",
+      "campo_ficha": "que_ver_es.mcb",
+      "fuente": "pb_1_mcb_2026"
+    },
+    {
+      "id": "msb",
+      "es": "Momento sin balón (defensa organizada)",
+      "campo_ficha": "que_ver_es.msb",
+      "fuente": "pb_2_msb_2026"
+    },
+    {
+      "id": "trans_ofensiva",
+      "es": "Transición ofensiva (contraataque)",
+      "campo_ficha": "que_ver_es.trans_ofensiva",
+      "fuente": "pb_3_transiciones_2026 p2-p14"
+    },
+    {
+      "id": "trans_defensiva",
+      "es": "Transición defensiva (presión tras pérdida)",
+      "campo_ficha": "que_ver_es.trans_defensiva",
+      "fuente": "pb_3_transiciones_2026 p16-p28"
+    },
+    {
+      "id": "abp",
+      "es": "Acciones a balón parado",
+      "campo_ficha": null,
+      "fuente": "pb_13_tecnica_tactica p15"
+    }
+  ],
+  "zonas": {
+    "propias_mcb": [
+      {
+        "id": "inicio",
+        "es": "Zona de inicio",
+        "comportamientos": [
+          "salidas combinadas",
+          "atraer para liberar",
+          "temporizar-fijar",
+          "inicio con centrales",
+          "reconocerse hombre libre"
+        ]
+      },
+      {
+        "id": "desarrollo",
+        "es": "Zona de desarrollo",
+        "comportamientos": [
+          "juego asociado",
+          "paciencia",
+          "abrir intervalos",
+          "velocidad de circulación",
+          "mirar cerca y lejos"
+        ]
+      },
+      {
+        "id": "progresion",
+        "es": "Zona de progresión",
+        "comportamientos": [
+          "juego combinativo",
+          "saltar líneas",
+          "acelerar la circulación",
+          "desmarques de apoyo y ruptura"
+        ]
+      },
+      {
+        "id": "finalizacion",
+        "es": "Zona de finalización",
+        "comportamientos": [
+          "verticalidad",
+          "rupturas",
+          "atacar intervalos",
+          "gestión de duelos",
+          "finalizaciones"
+        ]
+      }
+    ],
+    "numeracion_facilitadoras": {
+      "Z3": "inicio",
+      "Z2": "desarrollo",
+      "Z1": "finalizacion",
+      "fuente": "tips_tecnica_juveniles p3",
+      "nota": "en MSB la numeración es la del campo rival (Zona 3 = salida rival): no mezclar"
+    },
+    "carriles": {
+      "mcb": "5 carriles y 4 alturas (desplegados)",
+      "msb": "3 carriles y 3 alturas (replegados)",
+      "zonas_verticales": "2 bandas, 2 medios espacios y 1 central",
+      "fuente": "pb_1 p6, pb_2 p7, OCR tips_dinamicas p13"
+    },
+    "zonas_de_actuacion": [
+      {
+        "id": "I",
+        "es": "Intervención",
+        "color": "rojo",
+        "quienes": "los más cercanos al balón"
+      },
+      {
+        "id": "II",
+        "es": "Ayuda mutua",
+        "color": "amarillo",
+        "quienes": "intermedios: dan continuidad"
+      },
+      {
+        "id": "III",
+        "es": "Cooperación",
+        "color": "verde",
+        "quienes": "lejanos: estabilidad y anticipación"
+      }
+    ]
+  },
+  "sesion": {
+    "bloques": [
+      {
+        "id": "T0",
+        "es": "Motricidad / preparación física",
+        "medios": [
+          "ligada al ciclo"
+        ],
+        "nivel_respaldo": "adaptacion",
+        "fuente": "ciclos_matrices p7"
+      },
+      {
+        "id": "T1",
+        "bloque": "I · Inicial",
+        "es": "Analítica / conceptual",
+        "medios": [
+          "driles analíticos",
+          "técnica conceptual",
+          "figuras geométricas",
+          "ruedas de pase"
+        ],
+        "fuente": "fundamentacion_bloque_1 p1"
+      },
+      {
+        "id": "T2",
+        "bloque": "II · Central",
+        "es": "Facilitadora",
+        "medios": [
+          "duelos",
+          "oleadas",
+          "dinámicas intensivas (JER)",
+          "situaciones facilitadoras",
+          "rutinas de finalización"
+        ],
+        "fuente": "fundamentacion_bloque_2 p1, vallecas p13"
+      },
+      {
+        "id": "T3",
+        "bloque": "III · Final",
+        "es": "Global",
+        "medios": [
+          "dinámicas extensivas (JER)",
+          "fútbol condicionado",
+          "juego real"
+        ],
+        "fuente": "fundamentacion_bloque_1 p1"
+      }
+    ],
+    "esqueleto_f7_90min": {
+      "T0": 15,
+      "T1": 10,
+      "transicion_1": 5,
+      "T2": 20,
+      "transicion_2": 5,
+      "T3": 30,
+      "cierre": 5,
+      "nivel_respaldo": "adaptacion",
+      "fuente": "ciclos_matrices p7"
+    },
+    "esqueleto_f11": {
+      "T0": "40' fuerza + 20' endurance, por canal aparte",
+      "T1": 5,
+      "T2": 25,
+      "T3": "global",
+      "tiempo_pelota_min": {
+        "infantil": 60,
+        "cadete": 70
+      },
+      "microciclo": [
+        "Tensión (1/4 campo)",
+        "Duración (entre 1/4 y 1/2)",
+        "Velocidad (1/2 campo)"
+      ],
+      "nivel_respaldo": "adaptacion",
+      "fuente": "ciclos_matrices_metodologia_F11 §3-§4"
+    },
+    "regla": "T1, T2 y T3 trabajan el mismo contenido y suben en complejidad y globalidad"
+  },
+  "medios": [
+    {
+      "id": "individual",
+      "es": "Individuales",
+      "incluye": [
+        "ruedas de pase",
+        "tecnificación",
+        "conceptuales",
+        "posicionales"
+      ]
+    },
+    {
+      "id": "grupal",
+      "es": "Grupales",
+      "incluye": [
+        "rondos genéricos",
+        "rondos posicionales-estructurales",
+        "rondos vinculantes",
+        "espacios reducidos",
+        "juegos de posición",
+        "dinámicas intensivas",
+        "dinámicas extensivas",
+        "duelos",
+        "oleadas"
+      ]
+    },
+    {
+      "id": "sectorial",
+      "es": "Sectoriales",
+      "incluye": [
+        "táctica por líneas sin oposición",
+        "oposición facilitada",
+        "ataque vs defensa"
+      ]
+    },
+    {
+      "id": "intersectorial",
+      "es": "Intersectoriales",
+      "incluye": [
+        "dos líneas vinculadas"
+      ]
+    },
+    {
+      "id": "equipo",
+      "es": "Equipo",
+      "incluye": [
+        "fútbol condicionado",
+        "facilitadoras variables/invariables por zona",
+        "fútbol formal",
+        "partido"
+      ]
+    }
+  ],
+  "formatos": {
+    "duelos": {
+      "simetricos": [
+        "1v1",
+        "2v2"
+      ],
+      "asimetricos": [
+        "2v1",
+        "1v2"
+      ]
+    },
+    "dinamicas_intensivas": {
+      "simetricas": [
+        "3v3",
+        "4v4"
+      ],
+      "asimetricas": [
+        "3v2",
+        "4v3"
+      ],
+      "rasgos": "máxima intensidad, espacios pequeños a medianos, pocos jugadores, buena recuperación en pausas",
+      "fuente": "tips_dinamicas p6-p7"
+    },
+    "dinamicas_extensivas": {
+      "simetricas": [
+        "5v5",
+        "6v6",
+        "7v7",
+        "8v8"
+      ],
+      "asimetricas": [
+        "5v4",
+        "8v7"
+      ],
+      "rasgos": "más duración, espacios medianos y grandes, relaciones como en el partido"
+    },
+    "oleadas": [
+      {
+        "id": "genericas",
+        "formato": "1v1 a 3v3"
+      },
+      {
+        "id": "micro",
+        "formato": "4v4 a 5v5"
+      },
+      {
+        "id": "meso",
+        "formato": "6v6 a 7v7",
+        "zonas": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "id": "macro",
+        "formato": "8v8 a 11v11",
+        "zonas": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "juegos_de_posicion": [
+      {
+        "formato": "3v3+3",
+        "superioridad": "6v3",
+        "figura": "triángulo",
+        "carga": "alta densidad neuromuscular",
+        "nivel_respaldo": "afa"
+      },
+      {
+        "formato": "4v4+3",
+        "superioridad": "7v4",
+        "figura": "rombo",
+        "carga": "aeróbico-mixto",
+        "nivel_respaldo": "afa"
+      },
+      {
+        "formato": "4v4+4"
+      }
+    ]
+  },
+  "rondos": {
+    "tipos": [
+      {
+        "id": "basico",
+        "ref_afa": "R1-R21 (RB-01 a RB-19)",
+        "es": "Posesión vs recuperación en una figura"
+      },
+      {
+        "id": "vinculante",
+        "ref_afa": "R22-R25 (RB-20 a RB-23)",
+        "es": "Continúa la acción hacia un objetivo o zona"
+      },
+      {
+        "id": "posicional_estructural",
+        "ref_afa": "RPE1-RPE26 (RB-24 a RB-50)",
+        "es": "Posiciones del modelo de juego, con dirección",
+        "edad_min": 13,
+        "regla_fuente": "fundamentacion_bloque_2 p8: juegos de posición y rondos posicionales SOLO 13-18"
+      }
+    ],
+    "variantes": [
+      "limitar toques (AFA prefiere libres)",
+      "limitar tiempo para robar",
+      "tamaño de zona",
+      "comodines",
+      "parejas o tríos",
+      "dividir en zonas",
+      "rondo dinámico"
+    ],
+    "tips": [
+      "recibir a la espalda de la línea de presión",
+      "atraer para liberar",
+      "mirar lejos y 3er hombre",
+      "profundidad desde la anchura",
+      "ventaja para los desequilibrantes",
+      "provocar pasillos de penetración"
+    ]
+  },
+  "propuestas_pedagogicas": [
+    {
+      "id": "PP1",
+      "es": "Encadenamiento progresivo",
+      "logica": "cadena 1.0 → 1.1 → 1.2: mismo objetivo, de juego reducido a real",
+      "campo_ficha": "secuencia, deriva_de"
+    },
+    {
+      "id": "PP2",
+      "es": "Situaciones abiertas, facilitadoras y reales",
+      "logica": "ABIERTA (juego de posición) → FACILITADORA (con regresión) → REAL (táctica de conjunto)",
+      "campo_ficha": "atributos.situacion"
+    },
+    {
+      "id": "PP3",
+      "es": "Situaciones variables e invariables",
+      "logica": "inicial / intermedia / final, cada una variable (oposición real) o invariable; terminar en global variable",
+      "campo_ficha": "atributos.variedad",
+      "fuente": "pb_4 p51-p59"
+    }
+  ],
+  "fundamentos_tacticos_individuales": {
+    "ofensivos": [
+      "desmarques de apoyo",
+      "desmarques de ruptura",
+      "desmarques combinados",
+      "fijaciones",
+      "recepciones",
+      "desdoblamientos",
+      "perfiles ofensivos",
+      "finalizaciones",
+      "duelos ofensivos",
+      "amplitud",
+      "profundidad",
+      "temporizaciones",
+      "trayectorias",
+      "3er hombre"
+    ],
+    "defensivos": [
+      "anticipos",
+      "temporizaciones",
+      "permutas",
+      "intercepciones",
+      "posición básica",
+      "relevos",
+      "ubicaciones",
+      "marcajes",
+      "equilibrio",
+      "orientaciones",
+      "cargas",
+      "coberturas",
+      "perfiles defensivos",
+      "acosos",
+      "duelos defensivos"
+    ],
+    "fuente": "vallecas p12, pb_4 p33"
+  },
+  "principios": {
+    "transversales": [
+      "estar activos",
+      "intensidad innegociable",
+      "jugar rápido sin prisas",
+      "organización híbrida",
+      "ventajas relacionales",
+      "componentes espacio-relacionales: ubicación, distancia, trayectoria, orientación-perfil"
+    ],
+    "mcb": [
+      "sobrejugada (siempre uno más)",
+      "opción A-B-C-D (vertical, entre líneas, amplitud, seguridad)",
+      "gestión del espacio",
+      "estructuras-unidad colectiva",
+      "versatilidad",
+      "mirar cerca y lejos",
+      "atraer para liberar",
+      "hombre libre",
+      "3er hombre"
+    ],
+    "msb": [
+      "referencia = balón",
+      "cerrar pasillos centrales",
+      "coberturas sucesivas",
+      "orientar a banda",
+      "flotación",
+      "primer sprint",
+      "enjambre",
+      "sombra de presión",
+      "paso adelante",
+      "no saltar solo",
+      "regresar si nos superan"
+    ],
+    "trans_ofensiva": {
+      "por_intencion": [
+        "contraataque directo",
+        "ataque rápido",
+        "transición de conservación"
+      ],
+      "por_altura": [
+        "bloque alto",
+        "bloque medio",
+        "bloque bajo"
+      ],
+      "clave": "primer pase al frente; velocidad mental antes que física"
+    },
+    "trans_defensiva": {
+      "por_intencion": [
+        "presión tras pérdida",
+        "retardar-repliegue",
+        "temporización"
+      ],
+      "por_zona_perdida": [
+        "finalización (presión ideal)",
+        "desarrollo-progresión (crítica: replegar)",
+        "iniciación (emergencia)"
+      ],
+      "clave": "ataque previsivo (vigilancias); cambio de chip"
+    },
+    "estilos": [
+      "AE1/AE2 ataque elaborado",
+      "AD1/AD2 ataque directo",
+      "RPE1/RPE2 recuperación replegante",
+      "RP1/RP2 recuperación presionante"
+    ],
+    "fuente": "pb_1, pb_2, pb_3 (2026), pb_6 p12"
+  },
+  "habitos_innegociables": {
+    "todas": [
+      "movimiento continuo sin filas ni esperas",
+      "en el saque de meta el receptor llega perfilado",
+      "al robar, primer pase seguro",
+      "presión tras pérdida"
+    ],
+    "f11": [
+      "saque de banda corto al pie",
+      "15-20 m máximo entre líneas en bloque",
+      "lateral opuesto cerrado al carril central"
+    ],
+    "nivel_respaldo": "adaptacion",
+    "fuente": "ciclos_matrices p8; ciclos_matrices_metodologia_F11 §8"
+  },
+  "edades": {
+    "fases_afa": [
+      {
+        "fase": 1,
+        "es": "Fútbol de iniciación",
+        "edad": "5-6",
+        "etapa": "Iniciación: el balón y yo"
+      },
+      {
+        "fase": 2,
+        "es": "Fútbol infantil 1",
+        "edad": "7-9 (TIPS: 7-8)",
+        "etapa": "Adquisición I: enfrentamiento 1v1 y juego entre dos"
+      },
+      {
+        "fase": 3,
+        "es": "Fútbol infantil 2",
+        "edad": "10-12 (TIPS: 9-10)",
+        "etapa": "Adquisición II-III: juego de tres o más"
+      },
+      {
+        "fase": 4,
+        "es": "Fútbol juvenil 1",
+        "edad": "13-16 (TIPS: 11-12 'juego de once')",
+        "etapa": "Consolidación I"
+      },
+      {
+        "fase": 5,
+        "es": "Fútbol juvenil 2",
+        "edad": "17-21",
+        "etapa": "Consolidación II, perfeccionamiento"
+      }
+    ],
+    "nota_fases": "Resuelto 29/11: en India manda el nivel real (criterio_india). Los rangos de las fuentes (TIPS vs manual de Juveniles) quedan como orientación.",
+    "reglas": [
+      {
+        "regla": "juegos de posición y rondos posicionales solo 13-18",
+        "fuente": "fundamentacion_bloque_2 p8",
+        "nivel_respaldo": "afa"
+      },
+      {
+        "regla": "duelos puros ≥30 % de la sesión de 6 a 12 años",
+        "fuente": "fundamentacion_bloque_2 p3",
+        "nivel_respaldo": "sin_cita"
+      },
+      {
+        "regla": "gambeta desde los 5 años, sin mecanizar",
+        "fuente": "fundamentacion_bloque_2 p3",
+        "nivel_respaldo": "afa"
+      },
+      {
+        "regla": "remates: 7-8 lúdico; 9-10 superficie e intención; 11-12 rutinas y situaciones jugadas",
+        "fuente": "fundamentacion_bloque_2 p12",
+        "nivel_respaldo": "afa"
+      },
+      {
+        "regla": "dinámicas intensivas 3v3-4v4: foco 7-9 años, continuidad 10-12",
+        "fuente": "tips_dinamicas p1, p3",
+        "nivel_respaldo": "afa"
+      },
+      {
+        "regla": "ventaja numérica: comodines garantizados → reducción → superioridad posicional (Prebenjamín → Benjamín → Alevín)",
+        "fuente": "ciclos_matrices p9",
+        "nivel_respaldo": "adaptacion"
+      },
+      {
+        "regla": "Bloque I técnica general hasta Alevín; desde Infantil por puesto o individual",
+        "fuente": "vallecas p5",
+        "nivel_respaldo": "adaptacion"
+      }
+    ],
+    "criterio_india": {
+      "decidido": "Nico, 29/11/2026",
+      "regla": "agrupar por nivel técnico-táctico real (Diagnóstico + Anexo 1 'nivel academia', contenidos C1-C12) antes que por la edad del manual",
+      "juegos_de_posicion": [
+        {
+          "nivel": "inicial o bajo",
+          "edad": "cualquiera",
+          "usar": [
+            "rondos básicos (RB ref. R)",
+            "dinámicas simples"
+          ],
+          "no_usar": [
+            "juegos de posición",
+            "rondos posicionales-estructurales (RPE)"
+          ]
+        },
+        {
+          "nivel": "buen dominio técnico",
+          "edad_min": 11,
+          "usar": [
+            "juegos de posición simples con ventajas amplias (comodines)"
+          ]
+        },
+        {
+          "nivel": "cualquiera",
+          "edad_min": 13,
+          "usar": [
+            "regla AFA original: juegos de posición y RPE"
+          ]
+        }
+      ],
+      "duelos": "dentro de T1 o T2 (1v1, 2v2) en etapas formativas; no se fuerza el 30 % si quita tiempo a la T3",
+      "sesion": [
+        "T1 activación/técnica 10-15'",
+        "T2 situación/duelo/intensiva",
+        "T3 partido en igualdad con regla provocadora"
+      ]
+    }
+  },
+  "espacios_referencia_m": {
+    "nota": "Únicas medidas explícitas de la carpeta 506: pequeño / mediano / grande, de las Propuestas Pedagógicas (citan 'El Cerebro Campeón', 2017). El resto de las fichas: 'Definido según demanda'.",
+    "formatos": [
+      {
+        "formato": "1v1 / 2v1 conceptual",
+        "opciones": [
+          [
+            8,
+            15
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            12,
+            25
+          ]
+        ],
+        "fichas": [
+          "PP1-17",
+          "PP1-18",
+          "PP1-21"
+        ]
+      },
+      {
+        "formato": "rondo 4v2+4",
+        "opciones": [
+          [
+            10,
+            10
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "fichas": [
+          "PP1-07"
+        ]
+      },
+      {
+        "formato": "2v2 anticipos",
+        "opciones": [
+          [
+            10,
+            15
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            20,
+            30
+          ]
+        ],
+        "fichas": [
+          "PP1-23"
+        ]
+      },
+      {
+        "formato": "3v2 zona central",
+        "opciones": [
+          [
+            12,
+            20
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            18,
+            30
+          ]
+        ],
+        "fichas": [
+          "PP2-09",
+          "PP2-10",
+          "PP2-11",
+          "PP2-12"
+        ]
+      },
+      {
+        "formato": "4v4+1..3 comodines / 5v3 / 2v2",
+        "opciones": [
+          [
+            15,
+            25
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            25,
+            35
+          ]
+        ],
+        "fichas": [
+          "PP1-01",
+          "PP1-10",
+          "PP2-01",
+          "PP2-02",
+          "PP2-03",
+          "PP2-06",
+          "PP2-07",
+          "PP3-05",
+          "PP3-06",
+          "PP3-07",
+          "PP3-08",
+          "PP3-09"
+        ]
+      },
+      {
+        "formato": "rondo 5v3 / 3 equipos",
+        "opciones": [
+          [
+            15,
+            20
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            25,
+            35
+          ]
+        ],
+        "fichas": [
+          "PP2-18",
+          "PP2-19",
+          "PP2-20",
+          "PP2-21",
+          "PP2-22"
+        ]
+      },
+      {
+        "formato": "5v5 transición",
+        "opciones": [
+          [
+            20,
+            30
+          ],
+          [
+            25,
+            35
+          ],
+          [
+            30,
+            40
+          ]
+        ],
+        "fichas": [
+          "PP2-15",
+          "PP2-16"
+        ]
+      },
+      {
+        "formato": "7v7",
+        "opciones": [
+          [
+            20,
+            30
+          ],
+          [
+            30,
+            40
+          ],
+          [
+            35,
+            45
+          ]
+        ],
+        "fichas": [
+          "PP1-11"
+        ]
+      },
+      {
+        "formato": "6v6 / 4v3",
+        "opciones": [
+          [
+            25,
+            35
+          ],
+          [
+            30,
+            40
+          ],
+          [
+            35,
+            45
+          ]
+        ],
+        "fichas": [
+          "PP1-02",
+          "PP1-04",
+          "PP1-13",
+          "PP1-14",
+          "PP1-15"
+        ]
+      },
+      {
+        "formato": "3v2 descenso de línea (3 zonas)",
+        "opciones": [
+          [
+            30,
+            40
+          ],
+          [
+            40,
+            50
+          ],
+          [
+            50,
+            60
+          ]
+        ],
+        "fichas": [
+          "PP1-05"
+        ]
+      },
+      {
+        "formato": "rutinas defensivas 1v1",
+        "opciones": [
+          [
+            6,
+            6
+          ]
+        ],
+        "fichas": [
+          "RUD-01..RUD-11"
+        ]
+      }
+    ]
+  },
+  "atributos_ficha": {
+    "tipo_tarea": "medio (ver 'medios')",
+    "tiempo_pausa": "siempre 'Definido según demanda': AFA no fija carga",
+    "duelo_colectivo": [
+      "NO",
+      "No – Duelo individual",
+      "SÍ – 2 equipos",
+      "SÍ – 2 equipos + apoyos / comodín",
+      "SÍ – 3 equipos"
+    ],
+    "espacio_compartido": [
+      "Sí",
+      "No"
+    ],
+    "eii": "espacio individual de interacción (relativo); en DIN 'Espacio', en Rutinas 'Medidas'",
+    "equilibrio": {
+      "NO / 2 momentos": "ataque y defensa",
+      "SÍ – 4 momentos": "con las dos transiciones"
+    },
+    "orientacion": "si hay dirección de juego (en DIN: 'Direccionalidad')",
+    "posesion_ilimitada": [
+      "Sí",
+      "No",
+      "Solo para atacante"
+    ],
+    "equipo": "tabla fija Intersectorial / Sectorial / Grupal / Individual, sin selección en las fichas"
+  },
+  "familias": [
+    {
+      "cod": "CDE",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "conducción-dribbling: desmarques",
+      "foco_edad": "infantiles",
+      "marca_agua": "sí (Recorridos Formativos): redibujar"
+    },
+    {
+      "cod": "CDD",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "conducción-dribbling: desdoblamientos",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar (mismo autor que CDE)"
+    },
+    {
+      "cod": "CDU",
+      "bloque": "T1-T2",
+      "medio": "técnica conceptual con duelo",
+      "contenido": "conducción-dribbling: duelos",
+      "foco_edad": "infantiles",
+      "marca_agua": "sí: redibujar"
+    },
+    {
+      "cod": "CDF",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "conducción-dribbling: fijaciones",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "CDT",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "conducción-dribbling: temporización",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "CDY",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "conducción-dribbling: trayectorias",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "CD3",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "conducción-dribbling: 3er hombre",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "PRD",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "pase y recepción: desmarques",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "PRR",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "pase y recepción: recepciones",
+      "foco_edad": "infantiles",
+      "marca_agua": "sí: redibujar"
+    },
+    {
+      "cod": "PR3",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "pase y recepción: 3er hombre",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "PRB",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "pase y recepción: desdoblamientos",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "PRP",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "pase y recepción: perfiles ofensivos",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "REM",
+      "bloque": "T1-T2",
+      "medio": "técnica conceptual / rutinas de finalización",
+      "contenido": "remates y finalizaciones",
+      "foco_edad": "infantiles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "TCJ",
+      "bloque": "T1",
+      "medio": "técnica conceptual",
+      "contenido": "pase, desmarques, asociaciones",
+      "foco_edad": "juveniles",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "DUO",
+      "bloque": "T2",
+      "medio": "duelos (ref. D) y oleadas (ref. O)",
+      "contenido": "1v1, 2v1, 2v2, oleadas",
+      "foco_edad": null,
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "RB",
+      "bloque": "T2",
+      "medio": "rondos",
+      "contenido": "básicos y vinculantes (R) / posicionales-estructurales (RPE: solo 13-18)",
+      "foco_edad": "R: todas · RPE: 13-18",
+      "marca_agua": "no (PNG aprobado, leyenda A/C)"
+    },
+    {
+      "cod": "DIN",
+      "bloque": "T2",
+      "medio": "dinámicas intensivas",
+      "contenido": "3v3-4v4 y asimétricas; 60 ejercicios en 35 fichas",
+      "foco_edad": "7-9 (continuidad 10-12)",
+      "marca_agua": "sin revisar (DIN-19 aprobado)"
+    },
+    {
+      "cod": "DEX",
+      "bloque": "T3",
+      "medio": "dinámicas extensivas",
+      "contenido": "5v5 a 8v8",
+      "foco_edad": null,
+      "marca_agua": "sin revisar (DEX-05 y DEX-07 aprobados)"
+    },
+    {
+      "cod": "TC7",
+      "bloque": "T2-T3",
+      "medio": "táctica de conjunto F7 (propuesta facilitadora)",
+      "contenido": "salidas, progresión, finalización por zona",
+      "foco_edad": "F7",
+      "marca_agua": "no (PNG aprobado, leyenda A/C)"
+    },
+    {
+      "cod": "TC9",
+      "bloque": "T3",
+      "medio": "táctica de conjunto F9",
+      "contenido": "por zona",
+      "foco_edad": "F9",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "TC11",
+      "bloque": "T3",
+      "medio": "táctica de conjunto F11",
+      "contenido": "por zona",
+      "foco_edad": "F11",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "TCG",
+      "bloque": "T2-T3",
+      "medio": "táctica de conjunto general",
+      "contenido": "4 momentos",
+      "foco_edad": null,
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "TRA",
+      "bloque": "T2-T3",
+      "medio": "transiciones",
+      "contenido": "TO y TD",
+      "foco_edad": null,
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "PP1",
+      "bloque": "T2-T3",
+      "medio": "propuesta pedagógica: encadenamiento progresivo",
+      "contenido": "cadenas 1.0-8.1",
+      "foco_edad": null,
+      "marca_agua": "sin revisar (plantilla Maggiolo)"
+    },
+    {
+      "cod": "PP2",
+      "bloque": "T2-T3",
+      "medio": "propuesta pedagógica: abiertas-facilitadoras-reales",
+      "contenido": "cadenas 1.0-6.5",
+      "foco_edad": null,
+      "marca_agua": "sin revisar (plantilla Maggiolo)"
+    },
+    {
+      "cod": "PP3",
+      "bloque": "T2-T3",
+      "medio": "propuesta pedagógica: variables-invariables",
+      "contenido": "cadenas 1.0-5.0 + 4 fichas AFA (SF1-SF4)",
+      "foco_edad": null,
+      "marca_agua": "sin revisar (plantilla Maggiolo)"
+    },
+    {
+      "cod": "RUO",
+      "bloque": "T1-T2",
+      "medio": "rutinas ofensivas",
+      "contenido": "desmarques con duelos, cuadrantes, definición, centros",
+      "foco_edad": "juveniles (rutinas de finalización: foco Sub 13-15 y 17)",
+      "marca_agua": "sin revisar"
+    },
+    {
+      "cod": "RUD",
+      "bloque": "T1-T2",
+      "medio": "rutinas defensivas",
+      "contenido": "duelos 1v1, anticipos, intercepciones, centros",
+      "foco_edad": null,
+      "marca_agua": "sin revisar"
+    }
+  ]
+}

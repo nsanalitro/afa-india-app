@@ -1,0 +1,7 @@
+streamlit>=1.50
+gspread>=6.0
+google-auth>=2.30
+pandas
+tzdata
+reportlab>=4.0
+pillow

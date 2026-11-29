@@ -1,0 +1,197 @@
+{
+ "id": "CDE-01",
+ "ref_afa": null,
+ "familia": "Conducción – Dribbling – Desmarques",
+ "familia_cod": "CDE",
+ "fuente": {
+  "archivo": "6. Ejercitaciones AFA Internacional -20261019T102503Z-1-001\\6. Ejercitaciones AFA Internacional_\\5. Carpeta de Ejercitaciones Completas (506)\\1a. Secuencias Técnica Conceptual - Foco Infantiles (118)\\1. Conducción (53)\\1. PPT\\1. Conducción - Dribbling - Desmarques (18).pptx",
+  "diap": 6
+ },
+ "autor": "Lic. Lucas Maggiolo",
+ "deriva_de": null,
+ "nivel": 3,
+ "estado": "catalogada",
+ "titulo_es": "Conducción – Dribbling – Desmarques 1",
+ "orientado_a": "Orientado a Relaciones",
+ "atributos": {
+  "tipo_tarea": "Técnica Conceptual",
+  "tiempo_pausa": "Según Demandas",
+  "duelo_colectivo": "NO",
+  "espacio_compartido": "NO",
+  "eii": "Según Demandas",
+  "equilibrio": "NO",
+  "orientacion": "SÍ",
+  "posesion_ilimitada": "NO"
+ },
+ "jugadores": {
+  "n": null,
+  "estructura": null
+ },
+ "espacio_m": null,
+ "duracion": {
+  "total_min": null,
+  "series": null,
+  "pausa": null
+ },
+ "desarrollo_es": "Asociación de 2 jugadores\nEl jugador poseedor inicia una conducción hacia el intervalo entre los dos oponentes (figuras) para que en el momento preciso, asistir al desmarque del compañero, el cual será a espaldas de dichos oponentes, por entre medio de ambas figuras, para luego definir en alguno de los tres arcos.",
+ "variantes_es": [],
+ "que_ver_es": {
+  "mcb": "Perfilamientos – Velocidad de Conducción - Tensión del Pase - Temporización del Desmarque – Pase entre líneas.",
+  "msb": null,
+  "trans_ofensiva": null,
+  "trans_defensiva": null
+ },
+ "titulo_en": "Running with the ball – Dribbling – Runs to get free 1",
+ "desarrollo_en": "Combination between 2 players\nThe player on the ball runs with it towards the gap between the two opponents (mannequins) and, at the right moment, plays the ball into the run of their teammate, who goes in behind those opponents, between the two mannequins, and then finishes in any of the three goals.",
+ "variantes_en": null,
+ "que_ver_en": {
+  "mcb": "Body shape – Speed when running with the ball – Weight of the pass – Timing of the run – Pass between the lines"
+ },
+ "img_original": {
+  "archivo": "img/CDE-01.png",
+  "w": 1361,
+  "h": 765
+ },
+ "diagrama": {
+  "v": 1,
+  "campo": {
+   "w": 54,
+   "h": 31,
+   "medidas": null,
+   "borde": false
+  },
+  "el": [
+   {
+    "id": "A1",
+    "t": "jug",
+    "eq": "A",
+    "x": 4,
+    "y": 27
+   },
+   {
+    "t": "balon",
+    "x": 5.5,
+    "y": 26
+   },
+   {
+    "t": "plato",
+    "x": 6.5,
+    "y": 27
+   },
+   {
+    "t": "plato",
+    "x": 25,
+    "y": 27.5
+   },
+   {
+    "t": "plato",
+    "x": 6,
+    "y": 6
+   },
+   {
+    "t": "plato",
+    "x": 25,
+    "y": 6
+   },
+   {
+    "id": "A2",
+    "t": "jug",
+    "eq": "A",
+    "x": 25,
+    "y": 3.5
+   },
+   {
+    "t": "maniqui",
+    "x": 27.5,
+    "y": 21.5
+   },
+   {
+    "t": "maniqui",
+    "x": 27.5,
+    "y": 14
+   },
+   {
+    "t": "miniarco",
+    "x": 49.5,
+    "y": 23.5,
+    "ancho": 2.5,
+    "mira": "izq"
+   },
+   {
+    "id": "M2",
+    "t": "miniarco",
+    "x": 49.5,
+    "y": 16.5,
+    "ancho": 2.5,
+    "mira": "izq"
+   },
+   {
+    "t": "miniarco",
+    "x": 49.5,
+    "y": 9.5,
+    "ancho": 2.5,
+    "mira": "izq"
+   }
+  ],
+  "acc": [
+   {
+    "t": "cond",
+    "de": "A1",
+    "a": [
+     19,
+     19.5
+    ]
+   },
+   {
+    "t": "mov",
+    "de": "A2",
+    "a": [
+     33,
+     17.5
+    ],
+    "curva": [
+     31,
+     8
+    ]
+   },
+   {
+    "t": "pase",
+    "de": [
+     19.5,
+     19.3
+    ],
+    "a": [
+     32.3,
+     17.6
+    ]
+   },
+   {
+    "t": "tiro",
+    "de": [
+     33.5,
+     17.4
+    ],
+    "a": "M2"
+   }
+  ],
+  "notas": "Flechas agregadas según el desarrollo (el original no tiene flechas). Sin la marca de agua ni el logo del original. Proporciones del original (la ficha no trae medidas)."
+ },
+ "momento": [
+  "mcb"
+ ],
+ "principios": [],
+ "uso": [],
+ "edad": null,
+ "avisos": [],
+ "atributos_en": {
+  "tipo_tarea": "Conceptual technique",
+  "tiempo_pausa": "Set according to demand",
+  "duelo_colectivo": "No",
+  "espacio_compartido": "No",
+  "eii": "Set according to demand",
+  "equilibrio": "No",
+  "orientacion": "Yes",
+  "posesion_ilimitada": "No"
+ },
+ "etiqueta": null
+}

@@ -1,0 +1,76 @@
+{
+ "id": "RB-24",
+ "ref_afa": "RPE1",
+ "familia": "Rondos Básicos – Vinculantes y Posicionales",
+ "familia_cod": "RB",
+ "fuente": {
+  "archivo": "6. Ejercitaciones AFA Internacional -20261019T102503Z-1-001\\6. Ejercitaciones AFA Internacional_\\5. Carpeta de Ejercitaciones Completas (506)\\3a. Rondos Básicos - Vinculantes y Posicionales (50)\\1. Rondos Básicos - Vinculantes y Posicionales.pptx",
+  "diap": 29
+ },
+ "autor": null,
+ "deriva_de": null,
+ "nivel": 2,
+ "estado": "catalogada",
+ "titulo_es": "Rondo Posicional - Estructural (3 vs 3 + 3)",
+ "orientado_a": "Orientado a Relaciones",
+ "atributos": {
+  "tipo_tarea": "Rondo Estructural",
+  "tiempo_pausa": "Definido según Demanda",
+  "duelo_colectivo": "SI – 3 equipos",
+  "espacio_compartido": "Si",
+  "eii": "Definido según Demanda",
+  "equilibrio": "Si – 4 Momentos",
+  "orientacion": "Multidireccionalidad",
+  "posesion_ilimitada": "SI – 4 Momentos"
+ },
+ "jugadores": {
+  "n": null,
+  "estructura": "3v3+3"
+ },
+ "espacio_m": null,
+ "duracion": {
+  "total_min": null,
+  "series": null,
+  "pausa": null
+ },
+ "desarrollo_es": "Se divide el espacio en 3 zonas. En la primera zona se juega 3 vs 2 (uno de los poseedores se ubica por fuera del cuadrado como apoyo de seguridad), buscando pasar el balón a la zonas mas alejada donde se ubican los otros 3 jugadores. En la zona media hay un jugador del equipo que intenta recuperar, con el objetivo de no permitir que se filtre el pase.\nVan rotando los equipos a determinado tiempo.",
+ "variantes_es": [],
+ "que_ver_es": {
+  "mcb": "Trabajo de Estructuras\nDistancias – Tiempos – Alturas\nEstructuras Ofensivas – Posicionamientos – Perfilamientos",
+  "msb": "Recuperar lo antes posible el balón\nCortar líneas de pases\nEstructuras Defensivas – Posicionamientos – Acosos – Coberturas",
+  "trans_ofensiva": null,
+  "trans_defensiva": null
+ },
+ "titulo_en": "Positional–structural rondo (3v3+3)",
+ "desarrollo_en": "The area is split into 3 zones. In the first zone it is 3v2 (one of the players in possession stands outside the square as a safe support option), looking to pass the ball into the furthest zone, where the other 3 players are. In the middle zone there is one player from the team trying to win the ball back, whose aim is to stop the pass getting through.\nTeams rotate after a set time.",
+ "variantes_en": null,
+ "que_ver_en": {
+  "mcb": "Working on shape\nDistances – Timing – Line heights\nAttacking shape – Positioning – Body shape",
+  "msb": "Win the ball back as soon as possible\nCut passing lanes\nDefensive shape – Positioning – Closing down – Cover"
+ },
+ "img_original": {
+  "archivo": "img/RB-24.png",
+  "w": 1575,
+  "h": 931
+ },
+ "diagrama": null,
+ "momento": [
+  "mcb",
+  "msb"
+ ],
+ "principios": [],
+ "uso": [],
+ "edad": null,
+ "avisos": [],
+ "atributos_en": {
+  "tipo_tarea": "Structural rondo",
+  "tiempo_pausa": "Set according to demand",
+  "duelo_colectivo": "Yes – 3 teams",
+  "espacio_compartido": "Yes",
+  "eii": "Set according to demand",
+  "equilibrio": "Yes – 4 moments",
+  "orientacion": "Multidirectional",
+  "posesion_ilimitada": "Yes – 4 moments"
+ },
+ "etiqueta": null
+}

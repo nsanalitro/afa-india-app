@@ -1,0 +1,14 @@
+{
+ "nombre": "Diagnóstico · Semana 1",
+ "fase": "Diagnóstico",
+ "semana": 1,
+ "aprobada": "Nico, 29/11/2026",
+ "sesiones": [
+  {"dia": 1, "foco_es": "Control y pase", "foco_en": "First touch and passing",
+   "tareas": [{"tarea": "T1", "id": "PRR-05"}, {"tarea": "T2", "id": "RB-05"}, {"tarea": "T3", "id": "DEX-05"}]},
+  {"dia": 2, "foco_es": "Toma de decisiones en 1v1", "foco_en": "Decision-making in 1v1",
+   "tareas": [{"tarea": "T1", "id": "CDU-01"}, {"tarea": "T2", "id": "DUO-13"}, {"tarea": "T3", "id": "TC7-01"}]},
+  {"dia": 3, "foco_es": "Ocupación de espacios", "foco_en": "Occupying space",
+   "tareas": [{"tarea": "T1", "id": "PRR-12"}, {"tarea": "T2", "id": "DIN-19"}, {"tarea": "T3", "id": "DEX-07"}]}
+ ]
+}

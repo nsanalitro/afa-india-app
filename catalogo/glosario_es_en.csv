@@ -1,0 +1,139 @@
+es;en;estado;nota
+Ciclo matriz;Matrix cycle;deck;
+Vuelta;Round;deck;
+Semana / sesión / día;Week / session / day;deck;
+Introducción · Desarrollo · Perfeccionamiento;Introduction · Development · Refinement;deck;semanas 1, 2 y 3 del ciclo
+T0 Motricidad;T0 Motor skills;deck;
+T1 Analítica;T1 Analytical;deck;
+T2 Facilitadora;T2 Facilitating;deck;
+T3 Global;T3 Global;deck;
+Partido;Game;deck;
+Consigna;Instruction;deck;
+Cuerpo técnico;Coaching staff;deck;
+Cancha;Pitch;deck;inglés británico en todo el material
+Fútbol 7;7-a-side football;deck;
+Comodín;Joker;deck;
+Apoyo externo (comodín por fuera);Outside joker;propuesta;
+Ventaja numérica / superioridad;Numerical advantage / superiority;deck;
+Superioridad posicional;Positional superiority;deck;
+Inferioridad numérica / igualdad;Numerical inferiority / equality;propuesta;
+Salida de balón;Build-up play;deck;
+Presión alta;High press;deck;
+Pérdida / robo;Loss / recovery;deck;
+Bloque medio;Mid-block;deck;
+Progresión asociativa;Associative progression;deck;
+Finalización;Finishing;deck;
+Ataque en el área / defensa de área;Attack in the box / box defence;deck;
+Rechace / segunda jugada;Rebound / second ball;deck;
+Contraataque;Counterattack;deck;
+Acoso / vigilancia;Swarm press / watch;deck;solo para presión colectiva en bloque (Nico, 29/11)
+Acoso / acosos (fichas de tareas);Closing down;aprobado;Nico, 29/11
+Bascular;Shift;deck;
+Cobertura;Cover;deck;
+Primer palo / punto de penal / frontal del área;Near post / penalty spot / edge of the box;deck;
+Centro / rematador / remate;Cross / finisher / shot;deck;
+Diagrama;Diagram;deck;
+Qué ver;Coaching points;propuesta;columna Observar_EN
+Momento con balón (MCB);In possession;propuesta;
+Momento sin balón (MSB);Out of possession;propuesta;
+Transición MSB → MCB;Attacking transition;propuesta;de recuperar a atacar
+Transición MCB → MSB;Defensive transition;propuesta;de perder a defender
+1 vs 1;1v1;aprobado;Nico, 29/11 (el deck usaba "1vs1")
+Posicionamientos;Positioning;propuesta;
+Perfilamientos / perfiles;Body shape;propuesta;
+Pases;Passing;propuesta;
+Controles;First touch;propuesta;
+Recepciones;Receiving;propuesta;
+Conducción;Running with the ball;propuesta;
+Velocidad de conducción;Speed when running with the ball;propuesta;
+Dribbling / gambeta;Dribbling / take-ons;propuesta;
+Fijación / fijar;Fixing a defender;propuesta;
+Desmarque;Run to get free;propuesta;
+Temporización del desmarque;Timing of the run;propuesta;
+Desdoblamiento;Overlap;propuesta;
+Tercer hombre;Third-man run;propuesta;
+Tensión del pase;Weight of the pass;propuesta;
+Pase entre líneas;Pass between the lines;propuesta;
+Pases de seguridad;Safe passes;propuesta;
+Crear / cortar / tapar líneas de pase;Create / cut / block passing lanes;propuesta;
+Distancias · tiempos · alturas;Distances · timing · line heights;propuesta;
+Estructura ofensiva / defensiva;Attacking / defensive shape;propuesta;
+Armar la estructura;Get into shape;propuesta;
+Organización de la estructura;Organising the shape;propuesta;
+Presión tras pérdida;Counter-press;propuesta;
+Recuperar lo antes posible el balón;Win the ball back as soon as possible;propuesta;
+Decisión para recuperar;Decision to win the ball back;propuesta;
+Interceptación;Interception;propuesta;
+Marcajes;Marking;propuesta;
+Posturas;Defensive stance;propuesta;
+Defensa del balón;Defending the ball carrier;propuesta;
+Evitar ser eludido;Not getting beaten;propuesta;
+Regresos;Recovery runs;propuesta;
+Retardar acciones;Delaying;propuesta;
+Resoluciones rápidas;Quick decisions;propuesta;
+Cambio de orientación / cambio de lado;Switch of play;propuesta;
+Mirar lejos;Scanning far;propuesta;
+Correr a los espacios;Running into space;propuesta;
+Movimientos en busca de creación de espacios;Movements to create space;propuesta;
+Apoyos;Support;propuesta;
+Ataque rápido;Quick attack;propuesta;
+Gestión del duelo;Managing the duel;propuesta;
+Cambio de chip;Switching mindset;propuesta;
+Duelo / oleada;Duel / wave;propuesta;
+Rondo básico / estructural / vinculante / posicional;Basic / structural / linking / positional rondo;propuesta;
+Juego de posición;Positional play;propuesta;
+Técnica conceptual;Conceptual technique;propuesta;
+Táctica de conjunto;Team tactics;propuesta;
+Dinámicas intensivas / extensivas;Intensive / extensive games;propuesta;
+Orientado a relaciones;Relationship-oriented;propuesta;todas las fichas del piloto lo dicen
+Tipo de tarea;Task type;propuesta;atributo de la ficha
+Tiempo – pausa;Work – rest;propuesta;atributo de la ficha
+Definido según demanda;Set according to demand;propuesta;
+Duelo colectivo;Collective duel;propuesta;atributo de la ficha
+Espacio compartido;Shared space;propuesta;atributo de la ficha
+EII (Relativos);Relative interaction space (EII);aprobado;espacio relativo o de interacción (Nico, 29/11). La sigla no se desarrolla en las fichas
+Equilibrio;Balance;propuesta;atributo de la ficha
+Orientación (de la tarea);Direction;propuesta;atributo de la ficha
+Multidireccional;Multidirectional;propuesta;
+Superar la línea;Beat the line;propuesta;
+Posesión ilimitada;Unlimited possession;propuesta;atributo de la ficha
+Equipo en posesión;Team in possession;propuesta;
+Espacio delimitado;Marked-out area;propuesta;
+Arquero;Goalkeeper;propuesta;
+Arco / arco pequeño;Goal / mini goal;propuesta;
+Petos;Bibs;propuesta;
+Conos / platos / picas / vallas;Cones / flat markers / poles / hurdles;propuesta;
+Figuras (maniquíes);Mannequins;propuesta;
+Situación abierta;Open game;propuesta;
+Asociación (de 2 jugadores);Combination (between 2 players);propuesta;
+Apoyo de seguridad;Safe support option;propuesta;
+Variante;Variation;propuesta;
+A / C en los PNG originales;A = Goalkeeper · C = Joker;aprobado;leyenda obligatoria cuando el PDF usa el PNG original de AFA (Nico, 29/11)
+Arqueros como círculo blanco o negro (PNG originales);white / black = goalkeepers;aprobado;leyenda solo en los diagramas donde aparece así (Nico, 29/11)
+Descarga;Lay-off;propuesta;
+Velocidad en la circulación;Speed of ball circulation;propuesta;
+Pase preciso;Accurate passing;propuesta;
+Arcos de precisión;Target goals;propuesta;
+Agresividad en la marca;Aggressive marking;propuesta;
+Valentía;Courage;propuesta;
+Quites;Tackling;propuesta;
+Ubicación;Positioning;propuesta;
+Recuperación rápida;Quick recovery;propuesta;
+Presión intensiva;Intense pressing;propuesta;
+Apoyos de seguridad (rol en dinámicas);Safety support players;propuesta;en rondos se usó "safe support option"
+Apoyos de continuidad;Continuity support players;propuesta;
+Cuadrante central;Central area;propuesta;
+Zona de inicio / progresión / finalización;Start / progression / finishing zone;propuesta;
+Ataque organizado;Organised attack;propuesta;
+Oleadas;Waves;propuesta;
+Arqueros negro y celeste (DEX-07);black / light blue = goalkeepers;aprobado;leyenda de DEX-07 junto con "C = Joker" (Nico, 29/11)
+Diagnóstico (fase);Diagnosis;propuesta;PDF de M1
+Semana / sesión / foco;Week / session / focus;propuesta;PDF de M1
+Control y pase;First touch and passing;propuesta;eje de la sesión 1 del Diagnóstico
+Toma de decisiones en 1v1;Decision-making in 1v1;propuesta;eje de la sesión 2 del Diagnóstico
+Ocupación de espacios;Occupying space;propuesta;eje de la sesión 3 del Diagnóstico
+Cómo se juega (desarrollo);How it works;propuesta;título en el PDF de M1
+Leyenda;Key;propuesta;línea de leyenda bajo los PNG originales
+Formulario de devoluciones;Feedback form;propuesta;
+A definir;TBC;propuesta;espacio y duración sin dato
+Borrador, no enviar;DRAFT – NOT FOR SENDING;propuesta;marca del PDF cuando algo bloquea el envío

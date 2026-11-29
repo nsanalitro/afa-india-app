@@ -1,0 +1,15 @@
+.streamlit/secrets.toml
+credenciales*.json
+*.pem
+__pycache__/
+.venv/
+output/
+
+# Material crudo de AFA: nunca al repo (la biblioteca vive fuera de app\)
+*.pdf
+*.pptx
+*.mp4
+*.avi
+*.zip
+catalogo/_trabajo/
+.pytest_cache/

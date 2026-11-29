@@ -1,0 +1,83 @@
+{
+ "id": "RB-05",
+ "ref_afa": "R5",
+ "familia": "Rondos Básicos – Vinculantes y Posicionales",
+ "familia_cod": "RB",
+ "fuente": {
+  "archivo": "6. Ejercitaciones AFA Internacional -20261019T102503Z-1-001\\6. Ejercitaciones AFA Internacional_\\5. Carpeta de Ejercitaciones Completas (506)\\3a. Rondos Básicos - Vinculantes y Posicionales (50)\\1. Rondos Básicos - Vinculantes y Posicionales.pptx",
+  "diap": 7
+ },
+ "autor": null,
+ "deriva_de": null,
+ "nivel": 2,
+ "estado": "lista_india",
+ "titulo_es": "Rondós Básicos – 4 vs 2",
+ "orientado_a": "Orientado a Relaciones",
+ "atributos": {
+  "tipo_tarea": "Rondo Básico",
+  "tiempo_pausa": "Definido según Demanda",
+  "duelo_colectivo": null,
+  "espacio_compartido": "Si",
+  "eii": "Definido según Demanda",
+  "equilibrio": "SÏ – 2 Momentos",
+  "orientacion": "Multidireccional",
+  "posesion_ilimitada": null
+ },
+ "jugadores": {
+  "n": null,
+  "estructura": "4v2"
+ },
+ "espacio_m": null,
+ "duracion": {
+  "total_min": null,
+  "series": null,
+  "pausa": null
+ },
+ "desarrollo_es": "Rondo básico de 4 vs 2, donde los jugadores en posesión del balón juegan dentro del espacio delimitado intentando no perder la posesión. El que pierde la posesión, intercambia su posicionamiento con el jugador que recupero el balón.\nVariante: Se intercambian de posiciones entre: El que pierde el balón y el jugador de su derecha, con los dos jugadores que estaban recuperando.",
+ "variantes_es": [],
+ "que_ver_es": {
+  "mcb": "Perfiles – Posicionamientos – Pases – Controles – Resoluciones rápidas",
+  "msb": "Perfiles – Posicionamientos – Interceptación – Decisión para recuperar",
+  "trans_ofensiva": null,
+  "trans_defensiva": null
+ },
+ "titulo_en": "Basic rondo – 4v2",
+ "desarrollo_en": "Basic 4v2 rondo: the players in possession play inside the marked-out area, trying not to lose the ball. The player who loses possession swaps places with the player who won the ball back.\nVariation: the player who loses the ball and the player on their right swap places with the two players who were trying to win it back.",
+ "variantes_en": null,
+ "que_ver_en": {
+  "mcb": "Body shape – Positioning – Passing – First touch – Quick decisions",
+  "msb": "Body shape – Positioning – Interception – Decision to win the ball back"
+ },
+ "img_original": {
+  "archivo": "img/RB-05.png",
+  "w": 1733,
+  "h": 987
+ },
+ "diagrama": null,
+ "momento": [
+  "mcb",
+  "msb"
+ ],
+ "principios": [],
+ "uso": [
+  "diagnostico"
+ ],
+ "edad": null,
+ "avisos": [],
+ "atributos_en": {
+  "tipo_tarea": "Basic rondo",
+  "tiempo_pausa": "Set according to demand",
+  "duelo_colectivo": null,
+  "espacio_compartido": "Yes",
+  "eii": "Set according to demand",
+  "equilibrio": "Yes – 2 moments",
+  "orientacion": "Multidirectional",
+  "posesion_ilimitada": null
+ },
+ "etiqueta": null,
+ "diagrama_modo": "png",
+ "historial": [
+  "2026-11-29: inglés aprobado por Nico; diagrama = PNG original (opción A)"
+ ],
+ "leyenda_png_en": []
+}

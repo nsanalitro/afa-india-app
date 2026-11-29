@@ -1,0 +1,184 @@
+{
+ "id": "PRR-12",
+ "ref_afa": null,
+ "familia": "Pase y Recepción – Recepciones",
+ "familia_cod": "PRR",
+ "fuente": {
+  "archivo": "6. Ejercitaciones AFA Internacional -20261019T102503Z-1-001\\6. Ejercitaciones AFA Internacional_\\5. Carpeta de Ejercitaciones Completas (506)\\1a. Secuencias Técnica Conceptual - Foco Infantiles (118)\\2. Pase y Recepción (53)\\1. PPT\\2. Pase y Recepción - Recepciones (15).pptx",
+  "diap": 17
+ },
+ "autor": "Lic. Lucas Maggiolo",
+ "etiqueta": null,
+ "deriva_de": null,
+ "nivel": 3,
+ "estado": "lista_india",
+ "titulo_es": "Pase y Recepción – Recepciones 12",
+ "orientado_a": "Orientado a Relaciones",
+ "atributos": {
+  "tipo_tarea": "Técnica Conceptual",
+  "tiempo_pausa": "Según Demandas",
+  "duelo_colectivo": "NO",
+  "espacio_compartido": "NO",
+  "eii": "Según Demandas",
+  "equilibrio": "NO",
+  "orientacion": "SÍ",
+  "posesion_ilimitada": "NO"
+ },
+ "jugadores": {
+  "n": null,
+  "estructura": null
+ },
+ "espacio_m": null,
+ "duracion": {
+  "total_min": null,
+  "series": null,
+  "pausa": null
+ },
+ "desarrollo_es": "Asociación de 3 jugadores\nSe inicia con una conducción del poseedor y posterior pase en diagonal al descenso del segundo jugador, el cual descarga al tercer jugador que viene de frente y profundiza con un pase diagonal al espacio avanzado ante la carrera vertical del primer jugador que había iniciado la secuencia, el cual recibe lanzado en velocidad.",
+ "variantes_es": [],
+ "que_ver_es": {
+  "mcb": "Perfilamientos – Velocidad en la Circulación - Tensión del Pase - Temporización del Desmarque – Pase Preciso – Finalización",
+  "msb": null,
+  "trans_ofensiva": null,
+  "trans_defensiva": null
+ },
+ "titulo_en": "Passing and receiving – Receiving 12",
+ "desarrollo_en": "Combination between 3 players\nThe player on the ball runs with it and then plays a diagonal pass to the second player, who drops short; the second player lays it off to the third player, who arrives facing play and plays a diagonal pass into the space ahead for the vertical run of the first player (who started the sequence), who receives it at full speed.",
+ "variantes_en": null,
+ "que_ver_en": {
+  "mcb": "Body shape – Speed of ball circulation – Weight of the pass – Timing of the run – Accurate passing – Finishing"
+ },
+ "img_original": {
+  "archivo": "img/PRR-12.png",
+  "w": 1366,
+  "h": 768
+ },
+ "diagrama": {
+  "v": 1,
+  "campo": {
+   "w": 51,
+   "h": 25,
+   "medidas": null,
+   "borde": false
+  },
+  "el": [
+   {
+    "t": "plato",
+    "x": 5.5,
+    "y": 23
+   },
+   {
+    "t": "plato",
+    "x": 16,
+    "y": 23
+   },
+   {
+    "t": "plato",
+    "x": 35,
+    "y": 22.5
+   },
+   {
+    "t": "plato",
+    "x": 45.5,
+    "y": 22.5
+   },
+   {
+    "t": "plato",
+    "x": 5.5,
+    "y": 11.5
+   },
+   {
+    "t": "plato",
+    "x": 16,
+    "y": 11.5
+   },
+   {
+    "t": "plato",
+    "x": 35,
+    "y": 11
+   },
+   {
+    "t": "plato",
+    "x": 45.5,
+    "y": 11
+   },
+   {
+    "id": "A1",
+    "t": "jug",
+    "eq": "A",
+    "x": 2.5,
+    "y": 13
+   },
+   {
+    "id": "A2",
+    "t": "jug",
+    "eq": "A",
+    "x": 5,
+    "y": 13
+   },
+   {
+    "id": "A3",
+    "t": "jug",
+    "eq": "A",
+    "x": 45.5,
+    "y": 21
+   },
+   {
+    "id": "A4",
+    "t": "jug",
+    "eq": "A",
+    "x": 48,
+    "y": 21
+   },
+   {
+    "t": "balon",
+    "x": 44,
+    "y": 21
+   },
+   {
+    "t": "balon",
+    "x": 46.75,
+    "y": 19.3
+   },
+   {
+    "id": "A5",
+    "t": "jug",
+    "eq": "A",
+    "x": 46,
+    "y": 13
+   },
+   {
+    "id": "A6",
+    "t": "jug",
+    "eq": "A",
+    "x": 48.5,
+    "y": 13
+   }
+  ],
+  "acc": [],
+  "notas": "Copia fiel, sin la marca de agua: tres estaciones con dos jugadores cada una (fila de espera) y 8 platos. Pareja de la izquierda a la misma altura que la de abajo a la derecha, como en el original. Segundo balón arriba a la derecha, un poco separado para no tapar al jugador; sin el balón suelto de abajo (pedidos de Nico, 29/11). Sin flechas, como el original. Proporciones del original (la ficha no trae medidas)."
+ },
+ "momento": [
+  "mcb"
+ ],
+ "principios": [],
+ "uso": [
+  "diagnostico"
+ ],
+ "edad": null,
+ "avisos": [],
+ "atributos_en": {
+  "tipo_tarea": "Conceptual technique",
+  "tiempo_pausa": "Set according to demand",
+  "duelo_colectivo": "No",
+  "espacio_compartido": "No",
+  "eii": "Set according to demand",
+  "equilibrio": "No",
+  "orientacion": "Yes",
+  "posesion_ilimitada": "No"
+ },
+ "diagrama_modo": "reportlab",
+ "historial": [
+  "2026-11-29: aprobada por Nico (hoja Revision_Diagnostico_S1) · PRR-12: segundo balón agregado; altura de la pareja izquierda verificada igual al original"
+ ]
+}

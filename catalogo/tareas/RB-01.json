@@ -1,0 +1,128 @@
+{
+ "id": "RB-01",
+ "ref_afa": "R1",
+ "familia": "Rondos Básicos – Vinculantes y Posicionales",
+ "familia_cod": "RB",
+ "fuente": {
+  "archivo": "6. Ejercitaciones AFA Internacional -20261019T102503Z-1-001\\6. Ejercitaciones AFA Internacional_\\5. Carpeta de Ejercitaciones Completas (506)\\3a. Rondos Básicos - Vinculantes y Posicionales (50)\\1. Rondos Básicos - Vinculantes y Posicionales.pptx",
+  "diap": 3
+ },
+ "autor": null,
+ "deriva_de": null,
+ "nivel": 3,
+ "estado": "catalogada",
+ "titulo_es": "Rondós Básicos – 3 vs 1",
+ "orientado_a": "Orientado a Relaciones",
+ "atributos": {
+  "tipo_tarea": "Rondo Básico",
+  "tiempo_pausa": "Definido según Demanda",
+  "duelo_colectivo": null,
+  "espacio_compartido": "Si",
+  "eii": "Definido según Demanda",
+  "equilibrio": "SÏ – 2 Momentos",
+  "orientacion": "Multidireccional",
+  "posesion_ilimitada": null
+ },
+ "jugadores": {
+  "n": null,
+  "estructura": "3v1"
+ },
+ "espacio_m": null,
+ "duracion": {
+  "total_min": null,
+  "series": null,
+  "pausa": null
+ },
+ "desarrollo_es": "Rondo básico de 3 vs 1, donde los jugadores en posesión del balón juegan dentro del espacio delimitado intentando no perder la posesión. El que pierde la posesión, intercambia su posicionamiento con el jugador que estaba tratando de recuperar.",
+ "variantes_es": [],
+ "que_ver_es": {
+  "mcb": "Perfiles – Posicionamientos – Pases – Controles – Resoluciones rápidas",
+  "msb": "Perfiles – Posicionamientos – Interceptación – Decisión para recuperar",
+  "trans_ofensiva": null,
+  "trans_defensiva": null
+ },
+ "titulo_en": "Basic rondo – 3v1",
+ "desarrollo_en": "Basic 3v1 rondo: the players in possession play inside the marked-out area, trying not to lose the ball. The player who loses possession swaps places with the player who was trying to win it back.",
+ "variantes_en": null,
+ "que_ver_en": {
+  "mcb": "Body shape – Positioning – Passing – First touch – Quick decisions",
+  "msb": "Body shape – Positioning – Interception – Decision to win the ball back"
+ },
+ "img_original": {
+  "archivo": "img/RB-01.png",
+  "w": 1733,
+  "h": 1002
+ },
+ "diagrama": {
+  "v": 1,
+  "campo": {
+   "w": 29,
+   "h": 27,
+   "medidas": null
+  },
+  "zonas": [
+   {
+    "x": 0,
+    "y": 0,
+    "w": 29,
+    "h": 27,
+    "t": "sombra"
+   }
+  ],
+  "el": [
+   {
+    "id": "A1",
+    "t": "jug",
+    "eq": "A",
+    "x": 14.5,
+    "y": 2.5,
+    "n": "1"
+   },
+   {
+    "id": "A2",
+    "t": "jug",
+    "eq": "A",
+    "x": 4,
+    "y": 11,
+    "n": "2"
+   },
+   {
+    "id": "A3",
+    "t": "jug",
+    "eq": "A",
+    "x": 21.5,
+    "y": 23.5,
+    "n": "3"
+   },
+   {
+    "id": "B1",
+    "t": "jug",
+    "eq": "B",
+    "x": 14.5,
+    "y": 14.5,
+    "n": "1"
+   }
+  ],
+  "acc": [],
+  "notas": "Copia fiel del original: sin balón ni flechas. Proporciones del original (la ficha no trae medidas)."
+ },
+ "momento": [
+  "mcb",
+  "msb"
+ ],
+ "principios": [],
+ "uso": [],
+ "edad": null,
+ "avisos": [],
+ "atributos_en": {
+  "tipo_tarea": "Basic rondo",
+  "tiempo_pausa": "Set according to demand",
+  "duelo_colectivo": null,
+  "espacio_compartido": "Yes",
+  "eii": "Set according to demand",
+  "equilibrio": "Yes – 2 moments",
+  "orientacion": "Multidirectional",
+  "posesion_ilimitada": null
+ },
+ "etiqueta": null
+}
