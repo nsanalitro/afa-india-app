@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 
 from esquema import (ALERTA_CORREO_NUEVO, ALERTA_NO_REGISTRADO, ALERTA_SIN_RESPUESTAS, ALERTA_SIN_SESION, CUMPLIO,
-                     FORM_COLUMNAS, FORM_TAREAS, NO_RESPONDIO, TABS, TARDE)
+                     FORM_COLUMNAS, FORM_MARCA_TITULOS, FORM_TAREAS, NO_RESPONDIO, TABS, TARDE)
 
 PENDIENTE = "Pendiente (el día no terminó)"
 FORMATOS = ["%d/%m/%Y %H:%M:%S", "%d/%m/%Y %H:%M", "%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M:%S", "%d/%m/%Y", "%Y-%m-%d"]
@@ -47,6 +47,8 @@ def normalizar_devoluciones(df: pd.DataFrame, zona_sheet: str, zona_por_academia
             for t in FORM_TAREAS:
                 c = next((x for x in df.columns if x.strip().startswith(titulo) and f"[{t}]" in x), None)
                 cols[f"{clave}_{t}"] = c
+        elif clave == "marca":
+            cols[clave] = next((x for x in df.columns if x.strip() in FORM_MARCA_TITULOS), None)
         else:
             cols[clave] = next((x for x in df.columns if x.strip() == titulo), None)
     faltan = [k for k, v in cols.items() if v is None and not k.startswith(("obstaculo", "funciono", "cambiaria"))]

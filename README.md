@@ -77,5 +77,10 @@ escribe la fila de encabezados) cuando Nico lo autorice. El foco de cada sesión
 - Cuenta de servicio propia de India.
 - Datos que faltan para enviar: relevamiento (categorías, días, espacios), link del formulario, correo del director,
   contraseña de aplicación propia ([smtp]) y destinatario de prueba ([correo] prueba).
-- Crear el formulario con los títulos de FORM_COLUMNAS (esquema.py) y verificar con una respuesta de prueba la zona
-  horaria de la marca de tiempo y el formato de fecha (se asume día/mes/año).
+- Formulario: **creado el 29/11** ("AFA India - Coach feedback", cuenta institutovelez, carpeta AFA > INDIA,
+  link https://forms.gle/tj8jvxSXmVKaTQqh7, ya cargado en `Config`). Responde cualquiera con el link. Está vinculado
+  a la pestaña `Devoluciones`.
+  - Verificado con una respuesta de prueba: la marca de tiempo sale en la zona del Sheet (America/Los_Angeles) con
+    el encabezado "Marca temporal" (la app acepta también "Timestamp"); la fecha sale día/mes/año.
+  - Falta reemplazar las opciones provisorias de Academy y Category cuando llegue el relevamiento, y borrar la
+    respuesta de prueba ("TEST - delete") antes del 15/12.

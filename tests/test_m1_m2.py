@@ -143,6 +143,16 @@ def test_cumplimiento_con_zonas_horarias():
     assert tabla2.loc[tabla2["Entrenador"] == "Priya Sen", "Estado"].iloc[0] == cu.PENDIENTE
 
 
+def test_formulario_real_marca_temporal_y_sheet_en_los_angeles():
+    # Encabezado y zona tal como quedaron al vincular el formulario real (29/11/2026): Sheet es_ES en America/Los_Angeles.
+    crudo = _form([["15/12/2026 10:00:00", "15/12/2026", "K", "U12", "Ravi Kumar", "ravi@x.in"]])
+    crudo = crudo.rename(columns={FORM_COLUMNAS["marca"]: "Marca temporal"})
+    devs, avisos = cu.normalizar_devoluciones(crudo, "America/Los_Angeles", {"K": "Asia/Kolkata"})
+    assert avisos == []
+    # 10:00 en Los Ángeles (UTC-8) = 23:30 en Kolkata (UTC+5:30): sigue siendo el mismo día de la sesión
+    assert devs.iloc[0]["marca_local"].strftime("%d/%m %H:%M") == "15/12 23:30"
+
+
 def test_cumplimiento_sin_entrenadores_registrados():
     calendario, _ = cal.generar(CATS.iloc[:1], date(2026, 12, 15), 1, "Diagnóstico")
     devs, _ = cu.normalizar_devoluciones(_form([["15/12/2026 18:00:00", "15/12/2026", "K", "U12", "X", "x@x.in"]]),

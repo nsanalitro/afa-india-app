@@ -71,3 +71,6 @@ FORM_COLUMNAS = {
     "cambiaria": "What would you change next time?",
 }
 FORM_TAREAS = ["T1", "T2", "T3"]
+# Google escribe el encabezado de la marca de tiempo en el idioma del Sheet: el de India (es_ES) dice "Marca temporal"
+# (verificado al vincular el formulario el 29/11/2026). Se acepta cualquiera de estos.
+FORM_MARCA_TITULOS = ("Timestamp", "Marca temporal", "Marca de tiempo")
