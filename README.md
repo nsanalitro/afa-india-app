@@ -10,6 +10,7 @@ App de Streamlit para acompañar a los entrenadores de las academias de AFA Inte
 | Relevamiento | Se cargan y editan las academias, las categorías y los entrenadores esperados, con validaciones. Antes de cada guardado respalda lo anterior en la pestaña `Respaldo` y después verifica releyendo el Sheet. Si el Sheet cambió mientras tenías la pantalla abierta, no pisa nada. |
 | Planificación y envío (M1) | 1) Arma la semana de una categoría desde una plantilla del catálogo (`catalogo/planes/`), con los ajustes de jugadores, espacio y duración, y la guarda en `Planificacion`. 2) PDF por categoría con sus bloqueos. 3) Correo único al director con un PDF por categoría: vista previa, **envío de prueba obligatorio** y envío real con confirmación; queda registrado en `Envios`. |
 | Devoluciones y cumplimiento (M2) | Calendario de sesiones (desde los días de cada categoría), cumplimiento del día (cumplió / tarde / no respondió, hasta las 23:59 hora de la academia) y alertas. Se guarda en `Calendario`, `Cumplimiento_Diario` y `Alertas`. Espera a que exista el formulario (pestaña `Devoluciones`). |
+| Diagnóstico · nivel (M4) | Lee las fichas de observación del Diagnóstico (pestaña `Diagnostico`, segundo formulario). Promedia los bloques B1 control y pase, B2 1v1 y B3 espacio por categoría y sugiere el nivel: inicial, intermedio o buen dominio. Como segunda señal usa el % de T1 "Not achieved" del formulario diario de la semana 1. Muestra el detalle por conducta y lo que contestaron los entrenadores. La regla y los umbrales están en `catalogo/ficha_diagnostico_s1.json` (aprobados el 01/12). El nivel lo decide Nico. |
 | Capacitación (M3) | Temas de los zooms con y sin fecha, estado (Pendiente, Programada, Hecha, Suspendida), link al material y a la grabación y tarea entre zooms. Resumen con el próximo zoom. Si la pestaña está vacía, trae el borrador de la capacitación de lanzamiento (no se guarda hasta apretar Guardar). |
 
 **Bloqueos del envío (M1):** falta el link del formulario; falta el correo del director; una tarea no está en `lista_india` o le falta el inglés o el diagrama; **Players, Space o Duration en TBC o vacíos** (Nico, 29/11); hay menos días planificados que los que entrena la categoría; el paquete ya se envió. Una fila en estado «No se realiza» no bloquea.
@@ -30,6 +31,7 @@ Con esto están todos los módulos P0 de la hoja de ruta (M0 a M3). Sigue la hoj
 - `planificacion.py`: lógica de M1 (plantilla → filas → plan por categoría → bloqueos → correo).
 - `correo.py`: envío por SMTP de Gmail con los PDF adjuntos (secretos `[smtp]` y `[correo] prueba`).
 - `calendario.py` y `cumplimiento.py`: lógica de M2 (calendario, cumplimiento diario y alertas).
+- `diagnostico_nivel.py` y `paginas/nivel_diagnostico.py`: M4 (promedios por bloque y nivel sugerido por categoría).
 - `capacitacion.py`: lógica de M3 (validaciones, resumen y borrador de la capacitación de lanzamiento).
 - `paginas/planificacion_envio.py`, `paginas/devoluciones.py` y `paginas/zooms_capacitacion.py`: pantallas de M1, M2 y M3 (los nombres no repiten los de los módulos para que Python no los confunda).
 - `tests/`: pruebas con datos inventados, sin Sheet ni correos: `python -m pytest -q tests`.
@@ -84,3 +86,9 @@ escribe la fila de encabezados) cuando Nico lo autorice. El foco de cada sesión
     el encabezado "Marca temporal" (la app acepta también "Timestamp"); la fecha sale día/mes/año.
   - Falta reemplazar las opciones provisorias de Academy y Category cuando llegue el relevamiento, y borrar la
     respuesta de prueba ("TEST - delete") antes del 15/12.
+- Segundo formulario (M4), **creado el 29/11**: "AFA India - Diagnosis observation (week 1)",
+  https://forms.gle/gEynqU4pEnYWzxmp8, con las respuestas en la pestaña `Diagnostico`.
+  - Lo completa cada entrenador una vez por categoría, al cerrar la semana 1. Las conductas y la regla de nivel
+    están en `catalogo/ficha_diagnostico_s1.json`.
+  - Texto y umbrales aprobados por Nico el 01/12. La app ya lo lee (M4, pantalla "Diagnóstico · nivel").
+    Las opciones de Academy y Category también son provisorias.

@@ -1,0 +1,242 @@
+{
+  "_nota": "Ficha de observación del Diagnóstico (M4), Semana 1. APROBADA por Nico el 01/12/2026 (texto en inglés de las 15 conductas y umbrales 1 y 1,5). Fuente de verdad: la app la lee desde acá (app/catalogo). La completa cada entrenador una vez por categoría, al cierre de la semana 1. Explicación: diagnostico/Ficha_observacion_Diagnostico_S1.md.",
+  "version": "2026-12-01-aprobada",
+  "titulo_en": "AFA India - Diagnosis observation (week 1)",
+  "intro_en": "Please fill this in once per category, at the end of the first week. Think about the whole group, not about single players. There are no right or wrong answers: this helps us choose the right starting point for your group.",
+  "escala": {
+    "valores": [
+      {
+        "en": "Rarely",
+        "es": "Se ve poco",
+        "puntos": 0,
+        "ayuda_en": "Only a few players, or only once in a while"
+      },
+      {
+        "en": "Sometimes",
+        "es": "Se ve a veces",
+        "puntos": 1,
+        "ayuda_en": "About half of the players, or only when there is no pressure"
+      },
+      {
+        "en": "Often",
+        "es": "Se ve seguido",
+        "puntos": 2,
+        "ayuda_en": "Most players, most of the time, also under pressure"
+      }
+    ]
+  },
+  "contexto": [
+    {
+      "clave": "academia",
+      "en": "Academy",
+      "tipo": "desplegable (mismas opciones que el formulario diario)"
+    },
+    {
+      "clave": "categoria",
+      "en": "Category",
+      "tipo": "desplegable (mismas opciones que el formulario diario)"
+    },
+    {
+      "clave": "nombre",
+      "en": "Your name",
+      "tipo": "texto"
+    },
+    {
+      "clave": "correo",
+      "en": "Your email",
+      "tipo": "texto con validación de correo"
+    },
+    {
+      "clave": "sesiones",
+      "en": "Which sessions of week 1 did your group complete?",
+      "tipo": "casillas: Session 1 / Session 2 / Session 3"
+    },
+    {
+      "clave": "jugadores",
+      "en": "How many players came on average?",
+      "tipo": "número"
+    }
+  ],
+  "bloques": [
+    {
+      "id": "B1",
+      "es": "Sesión 1 · Control y pase (técnica base)",
+      "en": "Session 1 · First touch and passing",
+      "tareas": [
+        "PRR-05",
+        "RB-05",
+        "DEX-05"
+      ],
+      "items": [
+        {
+          "id": "B1.1",
+          "en": "Players receive with an open body shape (they can see the next pass)",
+          "es": "Reciben perfilados (ven el pase siguiente)",
+          "fuente": "Body shape (PRR-05, RB-05, DEX-05)"
+        },
+        {
+          "id": "B1.2",
+          "en": "The first touch moves the ball away from pressure and prepares the next action",
+          "es": "El primer toque aleja la pelota de la presión y prepara la acción siguiente",
+          "fuente": "First touch (RB-05)"
+        },
+        {
+          "id": "B1.3",
+          "en": "Passes are firm and reach the teammate's foot",
+          "es": "El pase es tenso y llega al pie",
+          "fuente": "Weight of the pass – Accurate passing (PRR-05)"
+        },
+        {
+          "id": "B1.4",
+          "en": "Players without the ball move to offer a passing line",
+          "es": "Sin pelota, se mueven para ofrecer línea de pase",
+          "fuente": "Support – Creating passing lanes (DEX-05), Positioning (RB-05)"
+        },
+        {
+          "id": "B1.5",
+          "en": "In the rondo, the players in the middle press together to win the ball back",
+          "es": "En el rondo, los del medio presionan juntos para recuperar",
+          "fuente": "Interception – Decision to win the ball back (RB-05)"
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "es": "Sesión 2 · Decisiones en el 1v1",
+      "en": "Session 2 · Decisions in 1v1",
+      "tareas": [
+        "CDU-01",
+        "DUO-13",
+        "TC7-01"
+      ],
+      "items": [
+        {
+          "id": "B2.1",
+          "en": "Players are brave: they take on the defender with the ball",
+          "es": "Se animan a encarar con pelota",
+          "fuente": "Dribbling / take-ons (CDU-01), Courage (CDU-01 MSB)"
+        },
+        {
+          "id": "B2.2",
+          "en": "After beating a player, they speed up",
+          "es": "Después de superar a un rival, aceleran",
+          "fuente": "Speed when running with the ball (CDU-01)"
+        },
+        {
+          "id": "B2.3",
+          "en": "In 2v1, they choose well between dribbling and passing (they fix the defender first)",
+          "es": "En el 2v1 eligen bien entre gambetear y pasar (fijan primero)",
+          "fuente": "Fixing a defender / Take-ons (DUO-13, TC7-01)"
+        },
+        {
+          "id": "B2.4",
+          "en": "Defenders stay on their feet, delay and steer the attacker away from goal",
+          "es": "Defendiendo, aguantan de pie, temporizan y orientan al atacante",
+          "fuente": "Defensive stance – Not getting beaten (DUO-13, TC7-01)"
+        },
+        {
+          "id": "B2.5",
+          "en": "When they lose the ball, they react at once to win it back",
+          "es": "Cuando pierden, reaccionan enseguida para recuperar",
+          "fuente": "Switching mindset – Quick recovery (CDU-01), Recovery runs (DUO-13)"
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "es": "Sesión 3 · Ocupación de espacios",
+      "en": "Session 3 · Occupying space",
+      "tareas": [
+        "PRR-12",
+        "DIN-19",
+        "DEX-07"
+      ],
+      "items": [
+        {
+          "id": "B3.1",
+          "en": "Players spread out (wide and deep) instead of all chasing the ball",
+          "es": "Se abren a lo ancho y a lo largo en vez de ir todos a la pelota",
+          "fuente": "Movements to create space (DIN-19, DEX-07)"
+        },
+        {
+          "id": "B3.2",
+          "en": "Players find space between opponents to receive",
+          "es": "Buscan espacios entre rivales para recibir",
+          "fuente": "Runs to get free – Passes between the lines (DEX-07)"
+        },
+        {
+          "id": "B3.3",
+          "en": "Before passing, players look up and see far options",
+          "es": "Antes de pasar, levantan la cabeza y ven opciones lejanas",
+          "fuente": "Scanning far (DEX-07)"
+        },
+        {
+          "id": "B3.4",
+          "en": "Without the ball, the team closes the centre and covers each other",
+          "es": "Sin pelota, el equipo cierra el centro y se cubre",
+          "fuente": "Recovery runs / Cover – Marking (DIN-19, DEX-07)"
+        },
+        {
+          "id": "B3.5",
+          "en": "After losing the ball, the nearest players press straight away",
+          "es": "Al perder, los más cercanos presionan enseguida",
+          "fuente": "Counter-press – Delaying (DIN-19, DEX-07)"
+        }
+      ]
+    }
+  ],
+  "abiertas": [
+    {
+      "clave": "cuesta_mas",
+      "en": "What does the group find hardest?",
+      "es": "¿Qué le cuesta más al grupo?",
+      "obligatoria": true
+    },
+    {
+      "clave": "otro",
+      "en": "Anything else we should know about the group?",
+      "es": "¿Algo más que debamos saber del grupo?",
+      "obligatoria": false
+    }
+  ],
+  "regla_nivel": {
+    "solo_para": "Nico (no se muestra a los entrenadores)",
+    "respaldo": "propuesta de Claude basada en criterio_planificacion_nico.md §5 y §11 y en metodologia.md §13: no es una escala validada; los umbrales se ajustan con los primeros datos · umbrales aprobados por Nico el 01/12/2026",
+    "calculo": "promedio de puntos (0-2) por bloque; si hay varios entrenadores en la categoría, se promedian sus fichas",
+    "niveles": [
+      {
+        "nivel": "inicial",
+        "condicion": "B1 < 1.0",
+        "plan": "Anexo 1 'nivel academia' Matriz 1 (C1 pase-recepción-finalización, C2 conducción-duelos); superioridad con comodines; rondos básicos 3v1-4v1-4v2; sin juegos de posición"
+      },
+      {
+        "nivel": "intermedio",
+        "condicion": "B1 >= 1.0 y no cumple 'buen dominio'",
+        "plan": "rondos básicos y vinculantes (R), dinámicas intensivas con superioridad; retiro progresivo de comodines"
+      },
+      {
+        "nivel": "buen_dominio",
+        "condicion": "B1 >= 1.5 y B2 >= 1.0 y B3 >= 1.0",
+        "plan": "desde 11-12 años: juegos de posición simples con ventajas amplias (comodines); desde 13: regla AFA (RPE)"
+      }
+    ],
+    "segunda_senal": "formulario diario de la semana 1: si más de la mitad de las respuestas de T1 dicen 'Not achieved', bajar un nivel o revisarlo con el entrenador",
+    "decision": "la escribe Nico por categoría; la regla solo sugiere",
+    "umbrales": {
+      "inicial_si_B1_menor_que": 1.0,
+      "buen_dominio_minimos": {
+        "B1": 1.5,
+        "B2": 1.0,
+        "B3": 1.0
+      }
+    }
+  },
+  "formulario": {
+    "creado": "2026-11-29, cuenta institutovelez, carpeta AFA > INDIA",
+    "id": "1O0fvozSViukJ0fDxrJ05juQl3bBQUCgwpN5yxJWC_vA",
+    "link": "https://forms.gle/gEynqU4pEnYWzxmp8",
+    "pestana_sheet": "Diagnostico",
+    "columnas": "Marca temporal · contexto (6) · '<bloque en> [<n>. <ítem en>]' por cada conducta (15) · 2 abiertas",
+    "pendiente": "reemplazar las opciones provisorias de Academy y Category cuando llegue el relevamiento; aprobación de Nico del texto en inglés y de los umbrales"
+  }
+}

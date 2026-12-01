@@ -112,6 +112,7 @@ def limpiar_cache() -> None:
     leer_tab.clear()
     columnas_pendientes.clear()
     leer_devoluciones.clear()
+    leer_diagnostico.clear()
     for k in [k for k in st.session_state if k.startswith("snap_")]:
         del st.session_state[k]
 
@@ -220,13 +221,10 @@ def agregar_columnas_nuevas(nombre: str) -> None:
     leer_tab.clear()
 
 
-@st.cache_data(ttl=60, show_spinner=False)
-def leer_devoluciones() -> pd.DataFrame | None:
-    """Respuestas del formulario (pestaña Devoluciones, la crea Google Forms). None si todavía no existe.
-    Las columnas son las del formulario: se interpretan en cumplimiento.normalizar_devoluciones."""
-    from esquema import TAB_DEVOLUCIONES
+def _leer_formulario(nombre: str) -> pd.DataFrame | None:
+    """Pestaña de respuestas de un Google Form, con sus columnas tal cual. None si todavía no existe."""
     try:
-        valores = _libro().worksheet(TAB_DEVOLUCIONES).get_all_values()
+        valores = _libro().worksheet(nombre).get_all_values()
     except gspread.WorksheetNotFound:
         return None
     if not valores:
@@ -234,6 +232,22 @@ def leer_devoluciones() -> pd.DataFrame | None:
     cab = valores[0]
     filas = [(f + [""] * len(cab))[:len(cab)] for f in valores[1:]]
     return pd.DataFrame(filas, columns=cab)
+
+
+@st.cache_data(ttl=60, show_spinner=False)
+def leer_devoluciones() -> pd.DataFrame | None:
+    """Respuestas del formulario diario (pestaña Devoluciones, la crea Google Forms). None si todavía no existe.
+    Las columnas son las del formulario: se interpretan en cumplimiento.normalizar_devoluciones."""
+    from esquema import TAB_DEVOLUCIONES
+    return _leer_formulario(TAB_DEVOLUCIONES)
+
+
+@st.cache_data(ttl=60, show_spinner=False)
+def leer_diagnostico() -> pd.DataFrame | None:
+    """Fichas de observación del Diagnóstico (M4, pestaña Diagnostico, la crea Google Forms). None si no existe.
+    Las columnas se interpretan en diagnostico_nivel.resumir."""
+    from esquema import TAB_DIAGNOSTICO
+    return _leer_formulario(TAB_DIAGNOSTICO)
 
 
 def zona_horaria_del_sheet() -> str:

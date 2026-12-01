@@ -22,6 +22,7 @@ pagina = st.navigation([
     st.Page("paginas/relevamiento.py", title="Relevamiento"),
     st.Page("paginas/planificacion_envio.py", title="Planificación y envío"),
     st.Page("paginas/devoluciones.py", title="Devoluciones y cumplimiento"),
+    st.Page("paginas/nivel_diagnostico.py", title="Diagnóstico · nivel"),
     st.Page("paginas/zooms_capacitacion.py", title="Capacitación"),
 ])
 pagina.run()

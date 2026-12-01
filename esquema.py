@@ -53,6 +53,9 @@ COLUMNAS_RESPALDO = ["Fecha_UTC", "Pestana", "Filas", "Contenido_JSON"]
 
 # ------------------------------------------------------------------ formulario de devoluciones (M2)
 TAB_DEVOLUCIONES = "Devoluciones"
+# Fichas de observación del Diagnóstico (M4): la crea el segundo Google Form (29/11/2026). Columnas en
+# catalogo/ficha_diagnostico_s1.json (diagnostico_nivel.columnas_items).
+TAB_DIAGNOSTICO = "Diagnostico"
 # Clave interna → título de la pregunta en el Google Form (hoja de ruta, sección 8). El formulario todavía no
 # existe: cuando se cree, estos títulos tienen que coincidir (o se corrigen acá). Las grillas de Forms generan
 # una columna por fila con el formato "Pregunta [T1]".

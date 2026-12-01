@@ -137,3 +137,8 @@ Leyenda;Key;propuesta;línea de leyenda bajo los PNG originales
 Formulario de devoluciones;Feedback form;propuesta;
 A definir;TBC;propuesta;espacio y duración sin dato
 Borrador, no enviar;DRAFT – NOT FOR SENDING;propuesta;marca del PDF cuando algo bloquea el envío
+Se ve poco;Rarely;aprobado (Nico, 01/12/2026);escala de la ficha de observación del Diagnóstico (M4): only a few players, or only once in a while
+Se ve a veces;Sometimes;aprobado (Nico, 01/12/2026);escala de la ficha: about half of the players, or only when there is no pressure
+Se ve seguido;Often;aprobado (Nico, 01/12/2026);escala de la ficha: most players, most of the time, also under pressure
+Ficha de observación del Diagnóstico;Diagnosis observation;aprobado (Nico, 01/12/2026);formulario aparte del diario, una vez por categoría al cierre de la semana 1
+¿Qué le cuesta más al grupo?;What does the group find hardest?;aprobado (Nico, 01/12/2026);pregunta abierta de la ficha
