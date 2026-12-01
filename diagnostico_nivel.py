@@ -9,7 +9,7 @@ import os
 
 import pandas as pd
 
-from esquema import FORM_MARCA_TITULOS
+from esquema import FORM_MARCA_TITULOS, valor_en
 
 RUTA_FICHA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "catalogo", "ficha_diagnostico_s1.json")
 NOMBRES_NIVEL = {"inicial": "Inicial", "intermedio": "Intermedio", "buen_dominio": "Buen dominio"}
@@ -34,8 +34,9 @@ def columnas_items(ficha: dict) -> list[tuple[str, str, str, str]]:
 
 
 def puntos(valor, ficha: dict):
-    """'Often' → 2 · 'Sometimes' → 1 · 'Rarely' → 0 · vacío o desconocido → None."""
-    v = str(valor or "").strip().lower()
+    """'Often' → 2 · 'Sometimes' → 1 · 'Rarely' → 0 · vacío o desconocido → None.
+    Acepta las opciones bilingües ('Often / প্রায়ই')."""
+    v = valor_en(valor).lower()
     for e in ficha["escala"]["valores"]:
         if v == e["en"].lower():
             return e["puntos"]
@@ -81,6 +82,7 @@ def resumir(df: pd.DataFrame, ficha: dict) -> tuple[pd.DataFrame, dict, list[str
     desconocidos = set()
     for _, r in df.iterrows():
         fila = {k: str(r[_col(df, t)]).strip() if _col(df, t) else "" for k, t in CONTEXTO.items()}
+        fila["sesiones"] = valor_en(fila["sesiones"])  # 'Session 1 / সেশন ১, …' → 'Session 1, …'
         marca = next((c for c in df.columns if str(c).strip() in FORM_MARCA_TITULOS), None)
         fila["marca"] = str(r[marca]).strip() if marca else ""
         for b_id, i_id, _texto, col in items:
@@ -126,7 +128,7 @@ def segunda_senal(devs: pd.DataFrame, desde, hasta) -> pd.DataFrame:
     d = devs[(devs["fecha_sesion"] >= desde) & (devs["fecha_sesion"] <= hasta)]
     filas = []
     for (aca, cat), g in d.groupby(["academia", "categoria"], sort=True):
-        resp = g["objetivo_T1"].astype(str).str.strip().str.lower()
+        resp = g["objetivo_T1"].map(valor_en).str.lower()
         resp = resp[resp != ""]
         if resp.empty:
             continue

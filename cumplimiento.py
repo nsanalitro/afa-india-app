@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 
 from esquema import (ALERTA_CORREO_NUEVO, ALERTA_NO_REGISTRADO, ALERTA_SIN_RESPUESTAS, ALERTA_SIN_SESION, CUMPLIO,
-                     FORM_COLUMNAS, FORM_MARCA_TITULOS, FORM_TAREAS, NO_RESPONDIO, TABS, TARDE)
+                     FORM_COLUMNAS, FORM_MARCA_TITULOS, FORM_TAREAS, NO_RESPONDIO, TABS, TARDE, valor_en)
 
 PENDIENTE = "Pendiente (el día no terminó)"
 FORMATOS = ["%d/%m/%Y %H:%M:%S", "%d/%m/%Y %H:%M", "%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M:%S", "%d/%m/%Y", "%Y-%m-%d"]
@@ -68,6 +68,8 @@ def normalizar_devoluciones(df: pd.DataFrame, zona_sheet: str, zona_por_academia
         for k, c in cols.items():
             if k not in ("marca", "fecha_sesion", "academia"):
                 fila[k] = str(r[c]).strip() if c else ""
+                if k.startswith(("objetivo_", "comprension_", "diagrama_")):
+                    fila[k] = valor_en(fila[k])  # opciones bilingües: se guarda la parte en inglés
         fila["correo"] = fila.get("correo", "").lower()
         filas.append(fila)
     return pd.DataFrame(filas), avisos

@@ -77,3 +77,15 @@ FORM_TAREAS = ["T1", "T2", "T3"]
 # Google escribe el encabezado de la marca de tiempo en el idioma del Sheet: el de India (es_ES) dice "Marca temporal"
 # (verificado al vincular el formulario el 29/11/2026). Se acepta cualquiera de estos.
 FORM_MARCA_TITULOS = ("Timestamp", "Marca temporal", "Marca de tiempo")
+
+# Opciones bilingües de los formularios (01/12/2026): "English / বাংলা" (ej. "Not achieved / অর্জিত হয়নি").
+# Los títulos y las filas de las grillas siguen solo en inglés (son los encabezados del Sheet).
+SEPARADOR_BILINGUE = " / "
+
+
+def valor_en(texto) -> str:
+    """Parte en inglés de una respuesta bilingüe: 'Partly / আংশিক' → 'Partly'. Las respuestas viejas, solo en inglés,
+    quedan igual. En las casillas (varias opciones separadas por coma) traduce cada una: 'Session 1 / সেশন ১,
+    Session 2 / সেশন ২' → 'Session 1, Session 2'."""
+    partes = [p.split(SEPARADOR_BILINGUE)[0].strip() for p in str(texto or "").split(",")]
+    return ", ".join(p for p in partes if p)

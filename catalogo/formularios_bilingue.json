@@ -1,0 +1,50 @@
+{
+  "_nota": "Textos bilingües EN + BN (বাংলা) de los dos Google Forms (pedido de Nico, 01/12/2026). Los títulos de las preguntas y las filas de las grillas quedan SOLO en inglés: son los encabezados del Sheet. El bengalí va en la descripción de cada pregunta y en las opciones de respuesta ('English / বাংলা'). La app toma la parte en inglés (esquema.valor_en). Traducción propuesta por Claude: revisar con un hablante nativo de West Bengal antes del 15/12. Términos: glosario_en_bn.csv.",
+  "diario": {
+    "form_id": "1Qz-_1s_tyGES9WumLr1pqKvPe_fTvt-gY7-cHhIJMAc",
+    "descripcion": "Thank you! This takes less than 3 minutes. We build these plans together: your answers help us improve the tasks and the diagrams. They are not an evaluation of you. Please answer on the same day of the session.\n\nধন্যবাদ! এটি পূরণ করতে ৩ মিনিটেরও কম সময় লাগে। আমরা একসাথে এই পরিকল্পনাগুলো তৈরি করি: আপনার উত্তর অনুশীলন ও ডায়াগ্রাম আরও ভালো করতে সাহায্য করে। এটি আপনার মূল্যায়ন নয়। অনুগ্রহ করে সেশনের দিনই উত্তর দিন।",
+    "preguntas": {
+      "Date of the session": "সেশনের তারিখ",
+      "Academy": "অ্যাকাডেমি",
+      "Category": "ক্যাটাগরি (বয়সভিত্তিক দল)",
+      "Your name": "আপনার নাম",
+      "Your email": "আপনার ইমেল",
+      "Was the objective achieved?": "প্রতিটি অনুশীলনের (T1, T2, T3) লক্ষ্য কি অর্জিত হয়েছে?",
+      "Did you understand the task well?": "আপনি কি অনুশীলনটি ভালোভাবে বুঝেছেন?",
+      "Was the diagram clear?": "ডায়াগ্রামটি কি পরিষ্কার ছিল?",
+      "If something was partly or not: what got in the way?": "কিছু আংশিক হলে বা না হলে: কী বাধা ছিল?",
+      "What worked well today?": "আজ কী ভালো হয়েছে?",
+      "What would you change next time?": "পরের বার কী বদলাবেন?"
+    },
+    "opciones": {
+      "Was the objective achieved?": ["Achieved / অর্জিত", "Partly / আংশিক", "Not achieved / অর্জিত হয়নি"],
+      "Did you understand the task well?": ["Yes / হ্যাঁ", "Mostly / বেশিরভাগ", "No / না"],
+      "Was the diagram clear?": ["Yes / হ্যাঁ", "Partly / আংশিক", "No / না"]
+    },
+    "error_email": "Please write a valid email address / সঠিক ইমেল ঠিকানা লিখুন",
+    "confirmacion": "Thank you! Your feedback was recorded. If you coach more than one category, use the link below to answer for the other one. / ধন্যবাদ! আপনার উত্তর জমা হয়েছে। একাধিক ক্যাটাগরি কোচ করলে, অন্যটির জন্য নিচের লিঙ্কটি ব্যবহার করুন।"
+  },
+  "observacion": {
+    "form_id": "1O0fvozSViukJ0fDxrJ05juQl3bBQUCgwpN5yxJWC_vA",
+    "descripcion": "Thank you! This takes less than 3 minutes. Please fill this in once per category, at the end of the first week. Think about the whole group, not about single players. There are no right or wrong answers: this helps us choose the right starting point for your group.\n\nধন্যবাদ! এটি পূরণ করতে ৩ মিনিটেরও কম সময় লাগে। প্রথম সপ্তাহের শেষে প্রতিটি ক্যাটাগরির জন্য একবার পূরণ করুন। আলাদা খেলোয়াড় নয়, পুরো দলের কথা ভাবুন। কোনো উত্তর ঠিক বা ভুল নয়: এটি আপনার দলের জন্য সঠিক শুরুর জায়গা বেছে নিতে আমাদের সাহায্য করে।\n\nHow to answer each statement / প্রতিটি বাক্যের উত্তর কীভাবে দেবেন:\nRarely / কম দেখা যায় = only a few players, or only once in a while / অল্প কয়েকজন খেলোয়াড়, বা মাঝেমধ্যে একবার\nSometimes / মাঝে মাঝে = about half of the players, or only when there is no pressure / প্রায় অর্ধেক খেলোয়াড়, বা শুধু চাপ না থাকলে\nOften / প্রায়ই = most players, most of the time, also under pressure / বেশিরভাগ খেলোয়াড়, বেশিরভাগ সময়, চাপের মধ্যেও",
+    "preguntas": {
+      "Academy": "অ্যাকাডেমি",
+      "Category": "ক্যাটাগরি (বয়সভিত্তিক দল)",
+      "Your name": "আপনার নাম",
+      "Your email": "আপনার ইমেল",
+      "Which sessions of week 1 did your group complete?": "প্রথম সপ্তাহের কোন সেশনগুলো আপনার দল সম্পন্ন করেছে?",
+      "How many players came on average?": "গড়ে কতজন খেলোয়াড় এসেছিল?",
+      "Session 1 · First touch and passing": "সেশন ১ · প্রথম টাচ ও পাস\n1. খেলোয়াড়রা শরীর খুলে বল রিসিভ করে (পরের পাস দেখতে পায়)\n2. প্রথম টাচে বল চাপ থেকে সরিয়ে নেয় এবং পরের কাজের জন্য তৈরি করে\n3. পাস জোরালো হয় এবং সতীর্থের পায়ে পৌঁছায়\n4. বল ছাড়া খেলোয়াড়রা নড়াচড়া করে পাসের লাইন তৈরি করে\n5. রন্ডোতে মাঝের খেলোয়াড়রা একসাথে প্রেস করে বল ফিরিয়ে নেয়",
+      "Session 2 · Decisions in 1v1": "সেশন ২ · ১ বনাম ১-এ সিদ্ধান্ত\n1. খেলোয়াড়রা সাহসী: বল নিয়ে ডিফেন্ডারের মুখোমুখি হয়\n2. একজনকে কাটিয়ে গেলে গতি বাড়ায়\n3. ২ বনাম ১-এ ড্রিবল আর পাসের মধ্যে ঠিক বেছে নেয় (আগে ডিফেন্ডারকে নিজের দিকে টানে)\n4. ডিফেন্ডাররা পড়ে না গিয়ে দাঁড়িয়ে থাকে, সময় নেয় এবং আক্রমণকারীকে গোল থেকে দূরে সরিয়ে দেয়\n5. বল হারালে সঙ্গে সঙ্গে বল ফিরিয়ে নিতে চেষ্টা করে",
+      "Session 3 · Occupying space": "সেশন ৩ · জায়গা দখল\n1. সবাই বলের পেছনে না দৌড়ে মাঠে ছড়িয়ে পড়ে (চওড়ায় ও গভীরে)\n2. বল নেওয়ার জন্য প্রতিপক্ষদের মাঝের ফাঁকা জায়গা খুঁজে নেয়\n3. পাস দেওয়ার আগে মাথা তুলে দূরের বিকল্পগুলো দেখে\n4. বল ছাড়া দল মাঝখান বন্ধ করে এবং একে অপরকে কভার করে\n5. বল হারানোর পর কাছের খেলোয়াড়রা সঙ্গে সঙ্গে প্রেস করে",
+      "What does the group find hardest?": "দলের জন্য সবচেয়ে কঠিন কী?",
+      "Anything else we should know about the group?": "দল সম্পর্কে আর কিছু কি আমাদের জানা দরকার?"
+    },
+    "opciones": {
+      "escala": ["Rarely / কম দেখা যায়", "Sometimes / মাঝে মাঝে", "Often / প্রায়ই"],
+      "Which sessions of week 1 did your group complete?": ["Session 1 / সেশন ১", "Session 2 / সেশন ২", "Session 3 / সেশন ৩"]
+    },
+    "error_email": "Please write a valid email address / সঠিক ইমেল ঠিকানা লিখুন",
+    "confirmacion": "Thank you! Your observation was recorded. If you coach more than one category, use the link below to fill it in for the other one. / ধন্যবাদ! আপনার পর্যবেক্ষণ জমা হয়েছে। একাধিক ক্যাটাগরি কোচ করলে, অন্যটির জন্য নিচের লিঙ্কটি ব্যবহার করুন।"
+  }
+}

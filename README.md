@@ -57,6 +57,15 @@ Hoy el Sheet está compartido como editor con `streamlit-control@afa-control-car
 
 La API de Sheets permite 60 lecturas por minuto por usuario y por proyecto, y esa cuota la comparten todas las apps que usen la misma cuenta. La app lee una pestaña por llamada y guarda el resultado 60 segundos (el botón «Actualizar datos» lo borra).
 
+## Formularios bilingües (inglés + bengalí)
+
+Pedido de Nico, 01/12/2026, para los entrenadores de West Bengal:
+- Los títulos de las preguntas y las filas de las grillas quedan solo en inglés, porque son los encabezados del Sheet.
+- El bengalí va en la descripción de cada pregunta y en las opciones ("Partly / আংশিক").
+- La app toma siempre la parte en inglés (`esquema.valor_en`), así que las respuestas viejas, solo en inglés, siguen sirviendo.
+- Los textos están en `catalogo/formularios_bilingue.json` y los términos en `catalogo/glosario_en_bn.csv`.
+- La traducción es una propuesta: hay que revisarla con un hablante nativo antes del 15/12.
+
 ## Seguridad
 
 - `secrets.toml`, `credenciales*.json` y `.venv` están en `.gitignore`.
