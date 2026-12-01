@@ -65,11 +65,15 @@ Pedido de Nico, 01/12/2026, para los entrenadores de West Bengal:
 - La app toma siempre la parte en inglés (`esquema.valor_en`), así que las respuestas viejas, solo en inglés, siguen sirviendo.
 - Los textos están en `catalogo/formularios_bilingue.json` y los términos en `catalogo/glosario_en_bn.csv`.
 - La traducción es una propuesta: hay que revisarla con un hablante nativo antes del 15/12.
+- **Cargado en los dos Forms el 01/12:** descripción del formulario, descripción de cada pregunta, opciones de las
+  grillas y de las casillas de sesiones, error del email y mensaje de confirmación. Verificado con gspread: los
+  encabezados del Sheet no cambiaron (`Devoluciones` 18 columnas, `Diagnostico` 24, ninguno con bengalí).
 
 ## Seguridad
 
 - `secrets.toml`, `credenciales*.json` y `.venv` están en `.gitignore`.
-- El repo tiene que ser privado.
+- El repo es **público** por decisión de Nico (01/12): no se sube nada sensible (ni secretos, ni datos personales,
+  ni credenciales).
 - Las escrituras al Sheet son en modo RAW: un texto que empiece con `=` queda como texto, no como fórmula.
 - No se guardan datos de jugadores, solo cantidades por categoría.
 
@@ -81,9 +85,8 @@ escribe la fila de encabezados) cuando Nico lo autorice. El foco de cada sesión
 
 ## Pendiente
 
-- Deploy en Streamlit Cloud. El repo privado ya existe: `nsanalitro/afa-india-app`, rama `main`, archivo `app.py`; se subió el 29/11.
-  En Secrets van `[auth] password` (una contraseña nueva, no la local) y `[gcp_service_account]` (el contenido del JSON).
-  Los pega Nico.
+- ~~Deploy en Streamlit Cloud~~: hecho el 01/12 (https://afa-india-app.streamlit.app/, repo `nsanalitro/afa-india-app`,
+  rama `main`, archivo `app.py`). Los Secrets los cargó Nico.
 - Fechas y temas de los zooms posteriores al lanzamiento (los pasa Nico).
 - Cuenta de servicio propia de India.
 - Datos que faltan para enviar: relevamiento (categorías, días, espacios), link del formulario, correo del director,
